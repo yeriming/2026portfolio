@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
+import { Raleway } from "next/font/google";
 import Navigation from "@/components/Navigation";
 import "./globals.css";
+
+const accentFont = Raleway({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-accent"
+});
 
 export const metadata: Metadata = {
   title: "Yerim Lee Portfolio",
@@ -18,9 +25,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
         />
       </head>
-      <body>
+      <body className={accentFont.variable}>
         <Navigation />
-        <main className="page-enter">{children}</main>
+        <main className="app-main page-enter">{children}</main>
       </body>
     </html>
   );

@@ -48,13 +48,13 @@ export default function ProjectGallery() {
             <Link href={`/projects/${project.slug}`} className="block">
               <div className="relative h-[280px] overflow-visible">
                 <div
-                  className="absolute left-10 top-8 h-[220px] w-[78%] rounded-3xl"
+                  className="absolute left-10 top-8 h-[220px] w-[78%]"
                   style={{
                     backgroundColor: accent,
                     transform: "rotate(-8deg)"
                   }}
                 />
-                <div className="absolute left-0 top-12 h-[220px] w-full overflow-hidden rounded-2xl bg-primary-subtle shadow-[0_18px_38px_-26px_rgba(25,30,70,0.45)] transition group-hover:-translate-y-1">
+                <div className="absolute left-0 top-12 h-[220px] w-full overflow-hidden bg-primary-subtle shadow-[0_18px_38px_-26px_rgba(25,30,70,0.45)] transition group-hover:-translate-y-1">
                   {thumbSrc ? (
                     // We intentionally keep a plain img tag here to support both local files and YouTube thumbnail URLs without extra config.
                     // eslint-disable-next-line @next/next/no-img-element
@@ -64,8 +64,8 @@ export default function ProjectGallery() {
                   )}
                 </div>
               </div>
-              <h3 className="font-body mt-5 text-[1.4rem] font-medium text-text-primary">{project.title}</h3>
-              <p className="mt-2 text-[0.96rem] text-text-secondary">{project.summary}</p>
+              <h3 className="type-section-title mt-5 text-text-primary">{project.title}</h3>
+              <p className="type-body mt-2 text-text-secondary">{project.summary}</p>
             </Link>
           </article>
         );

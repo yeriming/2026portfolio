@@ -3,6 +3,7 @@ export type Project = {
   title: string;
   period: string;
   projectType: "personal" | "hospital" | "coursework";
+  showInProjectsGrid?: boolean;
   showInGallery?: boolean;
   galleryOrder?: number;
   tags: string[];
@@ -32,6 +33,8 @@ export const projects: Project[] = [
     projectType: "personal",
     showInGallery: true,
     galleryOrder: 1,
+    projectsThumbnail: "/images/le-petit-care-grid.png",
+    projectsThumbnailYouTubeUrl: "",
     galleryThumbnail: "/images/lpc_fig3.jpg",
     thumbnailYouTubeUrl: "https://youtu.be/4Eh8qITCD0c",
     keyVisualYouTubeUrl: "https://youtu.be/4Eh8qITCD0c",
@@ -105,6 +108,8 @@ export const projects: Project[] = [
     projectType: "personal",
     showInGallery: true,
     galleryOrder: 4,
+    projectsThumbnail: "/images/sophybara-grid.png",
+    projectsThumbnailYouTubeUrl: "",
     galleryThumbnail: "/images/dojo_fig2.png",
     thumbnailYouTubeUrl: "https://youtu.be/5hgTFwhwkB0",
     keyVisualYouTubeUrl: "https://youtu.be/5hgTFwhwkB0",
@@ -131,6 +136,8 @@ export const projects: Project[] = [
     projectType: "personal",
     showInGallery: true,
     galleryOrder: 5,
+    projectsThumbnail: "/images/xnode-grid.png",
+    projectsThumbnailYouTubeUrl: "",
     galleryThumbnail: "/images/uxr_fig1.png",
     thumbnailYouTubeUrl: "https://www.youtube.com/watch?v=5Wr0mHVSbeA",
     keyVisualYouTubeUrl: "https://www.youtube.com/watch?v=5Wr0mHVSbeA",
@@ -154,6 +161,7 @@ export const projects: Project[] = [
   },
   {
     projectType: "personal",
+    showInProjectsGrid: false,
     showInGallery: false,
     galleryOrder: 6,
     thumbnail: "/images/acting_fig1.png",
@@ -196,6 +204,28 @@ export const projects: Project[] = [
         "Following PRISMA-ScR guidelines, eligible studies were systematically identified across multiple databases and screened for inclusion. Each included intervention was mapped onto the six sub-components of the COM-B model, with recurring design patterns and measurement gaps inductively extracted across studies rather than scored at the individual study level.",
       result:
         "The synthesis showed that most interventions emphasize procedural understanding, while physical stillness training, social support design, and automatic fear reduction remain consistently undertargeted. The resulting COM-B map provides a theory-based agenda for designing more comprehensive paediatric MRI preparation programmes and defining priority outcomes for future studies."
+    }
+  },
+  {
+    projectType: "personal",
+    showInGallery: false,
+    galleryOrder: 8,
+    projectsThumbnail: "/images/fictory-grid.png",
+    slug: "fictory",
+    title: "Fictory",
+    period: "2026.01 – Present",
+    tags: ["Research", "UX Design", "AI"],
+    summary:
+      "A mobile-first AI fandom storytelling platform where users co-create episodic chat narratives with character agents, switch scene cards in real time, and compose participatory story arcs through interactive dialogue and recommendation flows.",
+    description: {
+      background:
+        "Fictory addresses the gap between passive content consumption and active narrative participation in fandom communities. The project explores how AI-native storytelling interfaces can support emotionally engaging, user-driven story construction while preserving coherence and character voice.",
+      role:
+        "I led the end-to-end UX concept and interaction design direction, including fan behavior insight synthesis, narrative flow design, character-agent interaction patterns, and mobile interface strategy for episodic storytelling.",
+      process:
+        "The workflow combined competitive analysis, fandom journey mapping, scenario prototyping, and iterative interaction testing. Key features were refined around AI character recommendation, chat-based scene progression, and card-driven narrative branching to balance creative freedom with story continuity.",
+      result:
+        "The resulting concept defines a scalable product direction for AI-powered fandom storytelling, with validated UX hypotheses on immersion, creative agency, and replayability. Fictory is currently being advanced toward higher-fidelity prototype evaluation."
     }
   }
 ];

@@ -1,32 +1,40 @@
 export default function ContactPage() {
   return (
     <div className="page-shell">
-      <section className="max-w-[760px]">
-        <h1 className="page-title text-[clamp(2.1rem,4.2vw,3.2rem)] text-text-primary">Contact</h1>
-        <p className="mt-7 text-[1.05rem] leading-[1.85] text-text-secondary">
-          I&apos;m always open to discussing research, collaboration, or just a good conversation about design
-          and AI. Don&apos;t hesitate to reach out.
-        </p>
+      <section className="content-zone">
+        <h1 className="page-title type-page-title text-text-primary">Contact</h1>
+      </section>
 
-        <div className="mt-12 space-y-3">
-          <p className="text-[0.84rem] uppercase tracking-[0.08em] text-text-secondary">Email</p>
-          <a href="mailto:yerimisyerim@ewha.ac.kr" className="text-[1.06rem]">
-            yerimisyerim@ewha.ac.kr
-          </a>
-        </div>
-
-        <div className="mt-10 space-y-3">
-          <p className="text-[0.84rem] uppercase tracking-[0.08em] text-text-secondary">LinkedIn</p>
-          <a href="https://www.linkedin.com/in/yayrim/" target="_blank" rel="noreferrer" className="text-[1.06rem]">
-            linkedin.com/in/yayrim
-          </a>
-        </div>
-
-        <div className="mt-10 space-y-3">
-          <p className="text-[0.84rem] uppercase tracking-[0.08em] text-text-secondary">GitHub</p>
-          <a href="https://github.com/yeriming" target="_blank" rel="noreferrer" className="text-[1.06rem]">
-            github.com/yeriming
-          </a>
+      <section className="content-zone mt-8">
+        <div className="space-y-6">
+          <div>
+            <p className="type-section-title text-text-primary">Email</p>
+            <a href="mailto:yerimisyerim@ewha.ac.kr" className="type-body mt-2 inline-block text-text-primary">
+              yerimisyerim@ewha.ac.kr
+            </a>
+          </div>
+          <div>
+            <p className="type-section-title text-text-primary">LinkedIn</p>
+            <a
+              href="https://www.linkedin.com/in/yayrim/"
+              target="_blank"
+              rel="noreferrer"
+              className="type-body mt-2 inline-block text-text-primary"
+            >
+              linkedin.com/in/yayrim
+            </a>
+          </div>
+          <div>
+            <p className="type-section-title text-text-primary">GitHub</p>
+            <a
+              href="https://github.com/yeriming"
+              target="_blank"
+              rel="noreferrer"
+              className="type-body mt-2 inline-block text-text-primary"
+            >
+              github.com/yeriming
+            </a>
+          </div>
         </div>
       </section>
     </div>

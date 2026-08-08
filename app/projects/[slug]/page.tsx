@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { projects } from "@/data/projects";
 
@@ -7,6 +6,25 @@ type ProjectDetailPageProps = {
   params: {
     slug: string;
   };
+};
+
+const koreanSummaries: Record<string, string> = {
+  "le-petit-care":
+    "Le Petit Care는 ADHD 아동을 위해 AI와 XR을 결합한 맞춤형 디지털 치료 경험을 제안하는 프로젝트입니다. 스토리텔링 기반 미션과 행동 신호 분석을 통해 아이의 몰입을 높이고, 진단 및 훈련 과정에서 낙인감을 줄이는 사용자 경험을 설계했습니다.",
+  "vpt-robot":
+    "이 프로젝트는 사회적 로봇과의 상호작용에서 사람이 로봇의 시점을 얼마나 자연스럽게 채택하는지 실험적으로 탐색합니다. 특히 로봇의 눈 유무와 시각적 신념 단서가 관점 수용에 미치는 영향을 분리해 분석해, HRI 설계에 필요한 핵심 단서를 제시합니다.",
+  "samsung-hospital":
+    "소아 병원 환경에서 규칙 기반 대화 로봇과 LLM 기반 대화 로봇이 아동 반응에 어떤 차이를 만드는지 비교한 연구입니다. 심리척도와 행동 관찰을 통합해 아동의 개인차 패턴을 해석하고, 임상 환경에 적합한 로봇 상호작용 설계 방향을 도출하고 있습니다.",
+  sophybara:
+    "SophyBARA는 철학 토론을 더 쉽게 참여할 수 있도록 설계한 AI 멀티에이전트 플랫폼입니다. 카피바라 페르소나 에이전트와 구조화된 토론 흐름을 통해 초심자도 질문을 확장하고 관점을 전환하도록 돕는 참여형 학습 경험을 만듭니다.",
+  "xreal-xmc-uxr-lab":
+    "Xnode는 XR 제작팀의 협업 병목을 줄이기 위한 AI 보조 협업 플랫폼입니다. 회의 맥락, 팀 용어, 프로젝트 히스토리를 연결해 질의응답과 요약을 지원하고, 역할 간 커뮤니케이션 비용을 줄이는 워크플로우를 목표로 합니다.",
+  "acting-theory":
+    "이 연구는 기존의 단순 역할 프롬프팅을 넘어, 연기 이론 기반으로 AI 페르소나의 일관성과 진정성을 높이는 프레임워크를 제안합니다. Given Circumstances, Super-objective 등 핵심 개념을 프롬프트 모듈로 변환해 캐릭터 응답의 맥락 적합성을 강화합니다.",
+  "mri-comb-scoping-review":
+    "소아 MRI 비진정 준비 중재를 COM-B 행동모델로 재해석한 스코핑 리뷰입니다. 기존 중재가 놓치고 있는 요소를 체계적으로 정리해, 더 안전하고 효과적인 소아 MRI 준비 프로그램 설계를 위한 이론 기반 가이드를 제공합니다.",
+  fictory:
+    "Fictory는 팬덤 사용자가 AI 캐릭터와 함께 에피소드형 채팅 서사를 공동 창작할 수 있도록 설계한 모바일 스토리텔링 플랫폼입니다. 사용자는 대화 흐름 안에서 장면 카드를 실시간으로 전환하고, 추천 캐릭터와 상호작용하며, 참여형 내러티브를 확장해 나갈 수 있습니다. 이 프로젝트는 몰입감, 창작 주도성, 반복 참여성을 동시에 높이는 팬덤 UX 구조를 목표로 합니다."
 };
 
 export function generateStaticParams() {
@@ -53,96 +71,74 @@ export default function ProjectDetailPage({ params }: ProjectDetailPageProps) {
         : [];
   const keyVisualVideoUrl = project.keyVisualYouTubeUrl ?? project.videoUrl;
   const embeddedVideoUrl = keyVisualVideoUrl ? getYouTubeEmbedUrl(keyVisualVideoUrl) : null;
+  const koreanSummary =
+    koreanSummaries[project.slug] ??
+    "이 프로젝트는 사람 중심의 AI·HCI 관점에서 문제를 정의하고, 사용자 경험과 상호작용 품질을 높이기 위한 설계 방향을 탐색합니다.";
 
   return (
     <div className="page-shell">
-      <section className="border-b border-border pb-12">
-        <p className="text-[0.9rem] text-text-secondary">{project.period}</p>
-        <h1 className="page-title mt-3 text-[clamp(2rem,4.2vw,3.2rem)] text-text-primary">{project.title}</h1>
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {project.tags.map((tag) => (
-            <li
-              key={tag}
-              className="rounded-full bg-primary-subtle px-3 py-1 text-[0.78rem] font-medium text-primary"
-            >
-              {tag}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.95rem]">
+      <section className="content-zone border-b border-border pb-12">
+        <p className="type-meta text-text-secondary">{project.period}</p>
+        <h1 className="page-title type-page-title mt-3 text-text-primary">{project.title}</h1>
+        <div className="type-meta mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
           {project.paperLink ? (
-            <a href={project.paperLink} target="_blank" rel="noreferrer">
+            <a href={project.paperLink} target="_blank" rel="noreferrer" className="type-cta underline underline-offset-4">
               DOI
             </a>
           ) : null}
           {project.pdfLink ? (
-            <a href={project.pdfLink} target="_blank" rel="noreferrer">
+            <a href={project.pdfLink} target="_blank" rel="noreferrer" className="type-cta underline underline-offset-4">
               PDF
             </a>
           ) : null}
           {keyVisualVideoUrl ? (
-            <a href={keyVisualVideoUrl} target="_blank" rel="noreferrer">
+            <a href={keyVisualVideoUrl} target="_blank" rel="noreferrer" className="type-cta underline underline-offset-4">
               Video
             </a>
           ) : null}
         </div>
-        <p className="mt-7 w-full max-w-[980px] text-[1.04rem] leading-8 text-text-secondary">{project.summary}</p>
+        <div className="mt-7 space-y-3">
+          <p className="type-timeline-main text-text-primary">{koreanSummary}</p>
+          <p className="type-timeline-sub text-text-primary">{project.summary}</p>
+        </div>
       </section>
 
-      <section className="grid gap-10 py-12">
-        <article>
-          <h2 className="text-[1.55rem] font-medium tracking-[-0.02em] text-text-primary">Key Visuals</h2>
-          {embeddedVideoUrl ? (
-            <div className="mt-4 overflow-hidden rounded-xl bg-primary-subtle">
-              <div className="aspect-video w-full">
-                <iframe
-                  src={embeddedVideoUrl}
-                  title={`${project.title} key visual video`}
-                  className="h-full w-full"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                />
+      <section className="content-zone py-12">
+        {embeddedVideoUrl ? (
+          <div className="overflow-hidden bg-primary-subtle">
+            <div className="aspect-video w-full">
+              <iframe
+                src={embeddedVideoUrl}
+                title={`${project.title} key visual video`}
+                className="h-full w-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        ) : null}
+        {visualImages.length > 0 ? (
+          <div className="mt-4 grid gap-4 grid-cols-1">
+            {visualImages.map((imageSrc, index) => (
+              <div key={`${imageSrc}-${index}`} className="overflow-hidden bg-primary-subtle">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={imageSrc} alt={`${project.title} visual ${index + 1}`} className="block h-auto w-full object-contain" />
               </div>
-            </div>
-          ) : null}
-          {visualImages.length > 0 ? (
-            <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              {visualImages.map((imageSrc, index) => (
-                <div key={`${imageSrc}-${index}`} className="relative h-64 overflow-hidden rounded-xl bg-primary-subtle">
-                  <Image
-                    src={imageSrc}
-                    alt={`${project.title} visual ${index + 1}`}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          ) : (
-            !embeddedVideoUrl ? <div className="mt-4 h-64 rounded-xl bg-primary-subtle" /> : null
-          )}
-        </article>
-        <article>
-          <h2 className="text-[1.55rem] font-medium tracking-[-0.02em] text-text-primary">Background / Problem</h2>
-          <p className="mt-3 text-[1rem] leading-8 text-text-secondary">{project.description.background}</p>
-        </article>
-        <article>
-          <h2 className="text-[1.55rem] font-medium tracking-[-0.02em] text-text-primary">My Role</h2>
-          <p className="mt-3 text-[1rem] leading-8 text-text-secondary">{project.description.role}</p>
-        </article>
-        <article>
-          <h2 className="text-[1.55rem] font-medium tracking-[-0.02em] text-text-primary">Process / Method</h2>
-          <p className="mt-3 text-[1rem] leading-8 text-text-secondary">{project.description.process}</p>
-        </article>
-        <article>
-          <h2 className="text-[1.55rem] font-medium tracking-[-0.02em] text-text-primary">Result / Outcome</h2>
-          <p className="mt-3 text-[1rem] leading-8 text-text-secondary">{project.description.result}</p>
-        </article>
+            ))}
+          </div>
+        ) : !embeddedVideoUrl ? (
+          <div className="h-64 bg-primary-subtle" />
+        ) : null}
       </section>
 
-      <Link href="/projects" className="text-[0.95rem] font-medium text-primary">
-        ← Back to Projects
-      </Link>
+      <div className="content-zone">
+        <Link
+          href="/"
+          className="type-cta text-black hover:!text-black"
+        >
+          ← Back to Projects
+        </Link>
+      </div>
     </div>
   );
 }

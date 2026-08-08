@@ -72,20 +72,20 @@ export default function ProjectsList({ projects }: ProjectsListProps) {
   return (
     <div>
       <div className="mb-8 rounded-2xl border border-border/80 bg-white p-4 shadow-[0_10px_24px_-26px_rgba(20,26,68,0.6)]">
-        <p className="mb-3 text-[0.76rem] font-semibold uppercase tracking-[0.1em] text-primary">
+        <p className="type-label mb-3 text-primary">
           Filters
         </p>
 
         <div className="mb-4">
-          <p className="mb-2 text-[0.82rem] font-medium text-text-secondary">Project Type</p>
+          <p className="type-meta mb-2 font-medium text-text-secondary">Project Type</p>
           <div className="grid gap-2 sm:grid-cols-3">
             {projectTypeOptions.map((option) => (
               <label
                 key={option.id}
-                className={`flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 text-[0.78rem] transition ${
+                className={`type-meta flex cursor-pointer items-center gap-2 rounded-lg border px-3 py-2 transition ${
                   selectedProjectTypes.includes(option.id)
-                    ? "border-primary/45 bg-primary-subtle text-primary"
-                    : "border-border bg-white text-text-secondary hover:border-primary/30 hover:text-primary"
+                    ? "border-primary bg-primary-subtle text-text-primary"
+                    : "border-border bg-white text-text-secondary hover:border-primary hover:text-text-primary"
                 }`}
               >
                 <input
@@ -101,15 +101,15 @@ export default function ProjectsList({ projects }: ProjectsListProps) {
         </div>
 
         <div>
-          <p className="mb-2 text-[0.82rem] font-medium text-text-secondary">Topic</p>
+          <p className="type-meta mb-2 font-medium text-text-secondary">Topic</p>
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => setSelectedTopics([])}
-              className={`rounded-md px-2.5 py-1 text-[0.76rem] font-medium transition ${
+              className={`type-meta rounded-md px-2.5 py-1 font-medium transition ${
                 selectedTopics.length === 0
-                  ? "border border-primary bg-primary text-white"
-                  : "border border-primary/40 bg-white text-primary hover:bg-primary-subtle"
+                  ? "border border-primary bg-primary text-text-primary"
+                  : "border border-primary/50 bg-white text-text-primary hover:bg-primary-subtle"
               }`}
             >
               All topics
@@ -119,10 +119,10 @@ export default function ProjectsList({ projects }: ProjectsListProps) {
                 key={topic}
                 type="button"
                 onClick={() => handleToggleTopic(topic)}
-                className={`rounded-md px-2.5 py-1 text-[0.76rem] font-medium transition ${
+                className={`type-meta rounded-md px-2.5 py-1 font-medium transition ${
                   selectedTopics.includes(topic)
-                    ? "border border-primary bg-primary text-white"
-                    : "border border-primary/40 bg-white text-primary hover:bg-primary-subtle"
+                    ? "border border-primary bg-primary text-text-primary"
+                    : "border border-primary/50 bg-white text-text-primary hover:bg-primary-subtle"
                 }`}
               >
                 {topic}
