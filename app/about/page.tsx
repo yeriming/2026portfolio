@@ -53,7 +53,7 @@ export default function AboutPage() {
                   Undergraduate Researcher, HCI LAB, Department of Computer Science and Engineering, Ewha Womans University
                 </p>
                 <p className="type-timeline-sub mt-1 text-text-primary">
-                  Advisor: Prof. Youran Oh.
+                  Advisor: Prof. Uran Oh.
                 </p>
                 <p className="type-timeline-sub mt-1 text-text-primary">
                   Developing an algorithmic system to support actors&apos; creative character interpretation.
