@@ -14,6 +14,16 @@ export default function NewsPage() {
             <div className="border-l border-border pl-5">
               <p className="type-timeline-main text-text-primary">{item.textKr}</p>
               <p className="type-timeline-sub mt-1 text-text-primary">{item.textEn}</p>
+              {item.linkUrl ? (
+                <a
+                  href={item.linkUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="type-timeline-sub mt-1 inline-block text-text-primary underline underline-offset-4"
+                >
+                  {item.linkLabel ?? item.linkUrl}
+                </a>
+              ) : null}
             </div>
           </article>
         ))}

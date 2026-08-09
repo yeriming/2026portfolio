@@ -20,7 +20,7 @@ export default function AboutPage() {
           <h1 className="page-title type-page-title text-text-primary">
             Hi, I am Yerim.
             <br />
-            I design human-centered AI experiences.
+            I design <span className="bg-primary px-1 text-black">human-centered AI</span> experiences.
           </h1>
           <div className="type-body mt-6 w-full max-w-3xl space-y-4 text-text-primary">
             <p>
@@ -39,6 +39,44 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      
+      <section className="content-zone mt-16 border-t border-border pt-14">
+        <div className="content-grid-main gap-8 md:gap-14">
+          <div className="md:pt-1">
+            <h2 className="type-section-title text-text-primary">Experience</h2>
+          </div>
+          <div className="space-y-8">
+            <article className="timeline-row">
+              <p className="type-timeline-date text-text-primary">2026.07 – Present</p>
+              <div className="border-l border-border pl-5">
+                <p className="type-timeline-main text-text-primary">
+                  Undergraduate Researcher, HCI LAB, Department of Computer Science and Engineering, Ewha Womans University
+                </p>
+                <p className="type-timeline-sub mt-1 text-text-primary">
+                  Advisor: Prof. Uran Oh.
+                </p>
+                <p className="type-timeline-sub mt-1 text-text-primary">
+                  Developing an algorithmic system to support actors' creative character interpretation.
+                </p>
+              </div>
+            </article>
+            <article className="timeline-row">
+              <p className="type-timeline-date text-text-primary">2025.10 – 2026.06</p>
+              <div className="border-l border-border pl-5">
+                <p className="type-timeline-main text-text-primary">
+                  Research Associate, Department of Pediatric Emergency Medicine, Samsung Medical Center
+                </p>
+                <p className="type-timeline-sub mt-1 text-text-primary">
+                  Advisor: Prof. Meong Hi Son.
+                </p>
+                <p className="type-timeline-sub mt-1 text-text-primary">
+                  LLM-based research on pediatric-social robot interaction to enhance healthcare engagement.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
       <section className="content-zone mt-16 border-t border-border pt-14 scroll-mt-28">
         <div className="content-grid-main gap-8 md:gap-14">
@@ -47,20 +85,21 @@ export default function AboutPage() {
           </div>
           <div className="space-y-8">
             <article className="timeline-row">
-              <p className="type-timeline-date text-text-primary">2025.03 – 2025.08</p>
-              <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">Freie Universitat Berlin (Exchange) / TU Berlin (Credit Exchange)</p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Philosophy coursework at Freie Universitat Berlin and Human Factors credit exchange at TU Berlin.
-                </p>
-              </div>
-            </article>
-            <article className="timeline-row">
               <p className="type-timeline-date text-text-primary">2022.03 – 2027.02</p>
               <div className="border-l border-border pl-5">
                 <p className="type-timeline-main text-text-primary">Ewha Womans University, B.S. in Content Convergence</p>
                 <p className="type-timeline-sub mt-1 text-text-primary">
                   Double Major in Entrepreneurship · Minor in Psychology and Philosophy
+                </p>
+              </div>
+            </article>
+
+            <article className="timeline-row">
+              <p className="type-timeline-date text-text-primary">2025.03 – 2025.08</p>
+              <div className="border-l border-border pl-5">
+                <p className="type-timeline-main text-text-primary">Freie Universitat Berlin (Exchange) / TU Berlin (Credit Exchange)</p>
+                <p className="type-timeline-sub mt-1 text-text-primary">
+                  Philosophy coursework at Freie Universitat Berlin and Human Factors credit exchange at TU Berlin.
                 </p>
               </div>
             </article>

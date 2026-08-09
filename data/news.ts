@@ -2,19 +2,28 @@ export type NewsItem = {
   date: string;
   textKr: string;
   textEn: string;
+  linkUrl?: string;
+  linkLabel?: string;
 };
 
 export const newsItems: NewsItem[] = [
   {
+    date: "2026.07",
+    textKr: "이화여자대학교 컴퓨터공학과 HCI LAB에 학부연구생으로 합류했습니다(지도교수: 오유란 교수님).",
+    textEn: "Joined HCI LAB at Ewha Womans University as an Undergraduate Researcher(Advisor: Prof. Uran Oh).",
+    linkUrl: "https://hcil-ewha.github.io/homepage/",
+    linkLabel: "HCI LAB Website"
+  },
+  {
     date: "2026.02",
-    textKr: "삼성서울병원 소아응급의학과 전일제 연구원으로 합류했습니다. (지도교수: 손명희 교수님)",
+    textKr: "삼성서울병원 소아응급의학과 전일제 연구원으로 합류했습니다.",
     textEn:
-      "Started as a full-time Research Associate at the Department of Pediatric Emergency Medicine, Samsung Medical Center (Advisor: Prof. Meong Hi Son)."
+      "Started as a full-time Research Associate at the Department of Pediatric Emergency Medicine."
   },
   {
     date: "2025.10",
-    textKr: "삼성서울병원 소아응급의학과 연구 인턴으로 참여했습니다.",
-    textEn: "Joined Samsung Medical Center as a Research Intern in Pediatric Emergency Medicine."
+    textKr: "삼성서울병원 소아응급의학과 연구 인턴으로 참여했습니다(지도교수: 손명희 교수님).",
+    textEn: "Joined Samsung Medical Center as a Research Intern in Pediatric Emergency Medicine, Samsung Medical Center(Advisor: Prof. Meong Hi Son)."
   },
   {
     date: "2025.07",
