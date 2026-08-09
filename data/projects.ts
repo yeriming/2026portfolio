@@ -130,7 +130,7 @@ export const projects: Project[] = [
       result:
         "SophyBARA was deployed in-the-wild at a Seoul Business Agency XR/AI conference exhibition (Feb 2026). Formative feedback from 12 visitors indicated reduced psychological barriers and stronger reframing of binary thinking. The project was prepared as an ACM DIS 2026 interactive demo submission, with next steps including stronger pedagogical guidance and a structured closing mechanism for debate resolution."
     },
-    pdfLink: "",
+    pdfLink: "/docs/dis26e-sub5962-i8.pdf",
   },
   {
     projectType: "personal",
@@ -141,6 +141,18 @@ export const projects: Project[] = [
     galleryThumbnail: "/images/uxr_fig1.png",
     thumbnailYouTubeUrl: "https://www.youtube.com/watch?v=5Wr0mHVSbeA",
     keyVisualYouTubeUrl: "https://www.youtube.com/watch?v=5Wr0mHVSbeA",
+    galleryImages: [
+      "/images/xnode-detail/xnode-0.png",
+      "/images/xnode-detail/xnode-1.png",
+      "/images/xnode-detail/xnode-2.png",
+      "/images/xnode-detail/xnode-3.png",
+      "/images/xnode-detail/xnode-4.png",
+      "/images/xnode-detail/xnode-5.png",
+      "/images/xnode-detail/xnode-6.png",
+      "/images/xnode-detail/xnode-8.png",
+      "/images/xnode-detail/xnode-9.png",
+      "/images/xnode-detail/xnode-10.png"
+    ],
     slug: "xreal-xmc-uxr-lab",
     title: "Xnode: An AI-assisted Collaboration Platform for XR Production Teams",
     period: "2025.04 – Present",
@@ -211,9 +223,18 @@ export const projects: Project[] = [
     showInGallery: false,
     galleryOrder: 8,
     projectsThumbnail: "/images/fictory-grid.png",
+    galleryImages: [
+      "/images/fictory-detail/fictory-182.png",
+      "/images/fictory-detail/fictory-183.png",
+      "/images/fictory-detail/fictory-183-1.png",
+      "/images/fictory-detail/fictory-184.png",
+      "/images/fictory-detail/fictory-185.png",
+      "/images/fictory-detail/fictory-186.png",
+      "/images/fictory-detail/fictory-187.png"
+    ],
     slug: "fictory",
     title: "Fictory",
-    period: "2026.01 – Present",
+    period: "2026.05 – 2026.06",
     tags: ["Research", "UX Design", "AI"],
     summary:
       "A mobile-first AI fandom storytelling platform where users co-create episodic chat narratives with character agents, switch scene cards in real time, and compose participatory story arcs through interactive dialogue and recommendation flows.",
@@ -227,5 +248,171 @@ export const projects: Project[] = [
       result:
         "The resulting concept defines a scalable product direction for AI-powered fandom storytelling, with validated UX hypotheses on immersion, creative agency, and replayability. Fictory is currently being advanced toward higher-fidelity prototype evaluation."
     }
+  },
+  {
+    projectType: "coursework",
+    showInGallery: true,
+    galleryOrder: 9,
+    projectsThumbnail: "/images/campus-visual-grid.png",
+    galleryThumbnail: "/images/campus-visual-grid.png",
+    galleryImages: [
+      "/images/campus-visual-detail/campus-visual-01.png",
+      "/images/campus-visual-detail/campus-visual-02.png",
+      "/images/campus-visual-detail/campus-visual-03.png",
+      "/images/campus-visual-detail/campus-visual-04.png",
+      "/images/campus-visual-detail/campus-visual-05.png",
+      "/images/campus-visual-detail/campus-visual-06.png",
+      "/images/campus-visual-detail/campus-visual-07.png",
+      "/images/campus-visual-detail/campus-visual-08.png",
+      "/images/campus-visual-detail/campus-visual-09.png",
+      "/images/campus-visual-detail/campus-visual-10.png",
+      "/images/campus-visual-detail/campus-visual-11.png",
+      "/images/campus-visual-detail/campus-visual-12.png",
+      "/images/campus-visual-detail/campus-visual-13.png",
+      "/images/campus-visual-detail/campus-visual-14.png",
+      "/images/campus-visual-detail/campus-visual-15.png",
+      "/images/campus-visual-detail/campus-visual-16.png",
+      "/images/campus-visual-detail/campus-visual-17.png",
+      "/images/campus-visual-detail/campus-visual-18.png",
+      "/images/campus-visual-detail/campus-visual-19.png",
+      "/images/campus-visual-detail/campus-visual-20.png",
+      "/images/campus-visual-detail/campus-visual-21.png",
+      "/images/campus-visual-detail/campus-visual-22.png",
+      "/images/campus-visual-detail/campus-visual-23.png",
+      "/images/campus-visual-detail/campus-visual-24.png",
+      "/images/campus-visual-detail/campus-visual-25.png",
+      "/images/campus-visual-detail/campus-visual-26.png",
+      "/images/campus-visual-detail/campus-visual-27.png",
+      "/images/campus-visual-detail/campus-visual-28.png",
+      "/images/campus-visual-detail/campus-visual-29.png",
+      "/images/campus-visual-detail/campus-visual-30.png",
+      "/images/campus-visual-detail/campus-visual-31.png",
+      "/images/campus-visual-detail/campus-visual-32.png",
+      "/images/campus-visual-detail/campus-visual-33.png",
+      "/images/campus-visual-detail/campus-visual-34.png",
+      "/images/campus-visual-detail/campus-visual-35.png",
+      "/images/campus-visual-detail/campus-visual-36.png"
+    ],
+    slug: "campus-visual-beauty-service",
+    title: "Campus Visual Beauty: User Research and Service Proposal",
+    period: "2023.09 – 2023.12",
+    tags: ["Research", "UX Design"],
+    summary:
+      "A user research and service design project exploring how students enjoy campus visual beauty, and proposing interventions that bring changing natural elements into isolated indoor spaces.",
+    description: {
+      background:
+        "Many students describe campus beauty as an important source of comfort and happiness, but day-to-day behavior often happens indoors where opportunities to experience natural visual change are limited. This project examined how visual beauty is perceived, captured, and shared in real campus life.",
+      role:
+        "In a five-member user research studio team, I contributed to observation planning, field data collection, FGI facilitation, insight synthesis, and concept development for service opportunities that connect visual enjoyment with everyday student routines.",
+      process:
+        "The project combined unstructured and structured observations across time and locations, online behavior observation, two rounds of focus group interviews, mission-based photo sharing, and a follow-up survey. Insights were clustered around change-related beauty cues (season, weather, time, lighting), photo-taking triggers, and emotional restoration behaviors.",
+      result:
+        "We proposed service directions including context-aware AR filters, themed campus engagement ideas, and a concept for injecting dynamic natural visuals into enclosed indoor zones (e.g., ECC leisure areas) to improve momentary wellbeing. The work established a research-backed design rationale linking visual change, photo behavior, and student happiness."
+    },
+    pdfLink: ""
+  },
+  {
+    projectType: "coursework",
+    showInGallery: true,
+    galleryOrder: 10,
+    projectsThumbnail: "/images/busking-ux-grid.png",
+    galleryThumbnail: "/images/busking-ux-grid.png",
+    galleryImages: [
+      "/images/ux-design-2024-detail/ux-design-2024-01.png",
+      "/images/ux-design-2024-detail/ux-design-2024-02.png",
+      "/images/ux-design-2024-detail/ux-design-2024-03.png",
+      "/images/ux-design-2024-detail/ux-design-2024-04.png",
+      "/images/ux-design-2024-detail/ux-design-2024-05.png",
+      "/images/ux-design-2024-detail/ux-design-2024-06.png",
+      "/images/ux-design-2024-detail/ux-design-2024-07.png",
+      "/images/ux-design-2024-detail/ux-design-2024-08.png",
+      "/images/ux-design-2024-detail/ux-design-2024-09.png",
+      "/images/ux-design-2024-detail/ux-design-2024-10.png",
+      "/images/ux-design-2024-detail/ux-design-2024-11.png",
+      "/images/ux-design-2024-detail/ux-design-2024-12.png",
+      "/images/ux-design-2024-detail/ux-design-2024-13.png",
+      "/images/ux-design-2024-detail/ux-design-2024-14.png",
+      "/images/ux-design-2024-detail/ux-design-2024-15.png",
+      "/images/ux-design-2024-detail/ux-design-2024-16.png",
+      "/images/ux-design-2024-detail/ux-design-2024-17.png",
+      "/images/ux-design-2024-detail/ux-design-2024-18.png",
+      "/images/ux-design-2024-detail/ux-design-2024-19.png",
+      "/images/ux-design-2024-detail/ux-design-2024-20.png",
+      "/images/ux-design-2024-detail/ux-design-2024-21.png",
+      "/images/ux-design-2024-detail/ux-design-2024-22.png",
+      "/images/ux-design-2024-detail/ux-design-2024-23.png",
+      "/images/ux-design-2024-detail/ux-design-2024-24.png",
+      "/images/ux-design-2024-detail/ux-design-2024-25.png",
+      "/images/ux-design-2024-detail/ux-design-2024-26.png",
+      "/images/ux-design-2024-detail/ux-design-2024-27.png",
+      "/images/ux-design-2024-detail/ux-design-2024-28.png",
+      "/images/ux-design-2024-detail/ux-design-2024-29.png",
+      "/images/ux-design-2024-detail/ux-design-2024-30.png",
+      "/images/ux-design-2024-detail/ux-design-2024-31.png",
+      "/images/ux-design-2024-detail/ux-design-2024-32.png",
+      "/images/ux-design-2024-detail/ux-design-2024-33.png"
+    ],
+    slug: "busking-performer-ux-design",
+    title: "Experience Design for Busking Performers",
+    period: "2024.09 – 2024.12",
+    tags: ["Research", "UX Design", "AR"],
+    summary:
+      "A UX design coursework project that researched busking performer behaviors and audience interaction, then proposed scenario-based stage concepts using spatial AR and floating hologram techniques.",
+    description: {
+      background:
+        "Street performances rely heavily on real-time audience engagement, but performers often struggle to keep passersby attentive while simultaneously monitoring crowd reactions, stage flow, and surrounding conditions. The project set out to redesign this fragmented experience from the performer's perspective.",
+      role:
+        "As part of Team 2 in the 2024-2 UX Design class, I contributed to planning and conducting observations and FGI sessions, synthesizing user behavior patterns, and building performer-centered interaction scenarios that connect research insights with actionable service concepts.",
+      process:
+        "The team ran mixed qualitative research including agenda definition, field observation, focus group interviews, data clustering, behavior extraction, persona/scenario development, and technology mapping. Findings were translated into three performer scenarios and linked to implementation directions using Spatial Augmented Reality (SAR) and floating hologram references.",
+      result:
+        "The final output delivered a research-to-concept framework for busking UX: concrete behavior patterns, audience interaction pain points, and staged intervention ideas to help performers sustain attention and orchestrate audience responses more effectively in live settings."
+    },
+    pdfLink: "/docs/busking-ux-design-2024.pdf"
+  },
+  {
+    projectType: "coursework",
+    showInGallery: false,
+    galleryOrder: 11,
+    projectsThumbnail: "/images/xr-ay-detail/xr-ay-18.png",
+    galleryThumbnail: "/images/xr-ay-detail/xr-ay-01.png",
+    galleryImages: [
+      "/images/xr-ay-detail/xr-ay-01.png",
+      "/images/xr-ay-detail/xr-ay-02.png",
+      "/images/xr-ay-detail/xr-ay-03.png",
+      "/images/xr-ay-detail/xr-ay-04.png",
+      "/images/xr-ay-detail/xr-ay-05.png",
+      "/images/xr-ay-detail/xr-ay-06.png",
+      "/images/xr-ay-detail/xr-ay-07.png",
+      "/images/xr-ay-detail/xr-ay-08.png",
+      "/images/xr-ay-detail/xr-ay-09.png",
+      "/images/xr-ay-detail/xr-ay-10.png",
+      "/images/xr-ay-detail/xr-ay-11.png",
+      "/images/xr-ay-detail/xr-ay-12.png",
+      "/images/xr-ay-detail/xr-ay-13.png",
+      "/images/xr-ay-detail/xr-ay-14.png",
+      "/images/xr-ay-detail/xr-ay-15.png",
+      "/images/xr-ay-detail/xr-ay-16.png",
+      "/images/xr-ay-detail/xr-ay-17.png",
+      "/images/xr-ay-detail/xr-ay-18.png",
+      "/images/xr-ay-detail/xr-ay-19.png"
+    ],
+    slug: "xr-ay-contamination-prevention",
+    title: "XR-ay: XR-based Contamination Prevention Feedback for Surgical Environments",
+    period: "2024.09 – 2024.12",
+    tags: ["Research", "UX Design", "XR"],
+    summary:
+      "A UX design class project proposing an XR feedback system that helps inexperienced surgical trainees detect and prevent contamination events in sterile operating environments.",
+    description: {
+      background:
+        "In operating rooms, contamination events can lead to severe outcomes such as surgical site infection and sepsis, yet novices struggle to continuously track sterile boundaries while focusing on procedures. Existing training improves awareness but does not fully prevent real-time contamination behaviors in complex environments.",
+      role:
+        "In a team-based UX design studio project, I contributed to problem framing, target-user definition, prior-work analysis, and interaction concept development linking contamination rules with immediate behavioral feedback in simulated surgical contexts.",
+      process:
+        "The project synthesized literature and benchmark research (ARSterileSim, Aseptic Technique VR, Clean-AR), defined contamination-prone actions and user needs, and mapped a staged prototyping strategy: VR simulation for interaction validation, followed by AR-oriented expansion planning with tracking and contextual visualization of sterile/non-sterile zones.",
+      result:
+        "The final concept, XR-ay, defined a contamination prevention feedback system that supports real-time recognition and preemptive correction of risky actions, with a clear pathway from simulation-based prototype evaluation to integration with practical XR surgical workflows."
+    },
+    pdfLink: "/docs/xr-ay-2024.pdf"
   }
 ];

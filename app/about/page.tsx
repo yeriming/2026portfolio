@@ -51,7 +51,7 @@ export default function AboutPage() {
               <div className="border-l border-border pl-5">
                 <p className="type-timeline-main text-text-primary">Freie Universitat Berlin (Exchange) / TU Berlin (Credit Exchange)</p>
                 <p className="type-timeline-sub mt-1 text-text-primary">
-                  Philosophy coursework at Freie Universitat Berlin and HCI-related credit exchange at TU Berlin.
+                  Philosophy coursework at Freie Universitat Berlin and Human Factors credit exchange at TU Berlin.
                 </p>
               </div>
             </article>
