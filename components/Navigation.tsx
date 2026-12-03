@@ -36,7 +36,7 @@ export default function Navigation() {
         </nav>
       </header>
 
-      <aside className="fixed left-0 top-0 z-40 hidden h-screen w-[430px] border-r border-border bg-[#FDFF6C] px-9 py-12 md:flex md:flex-col">
+      <aside className="fixed left-0 top-0 z-40 hidden h-screen w-[300px] border-r border-border bg-[#FDFF6C] px-8 py-12 md:flex md:flex-col">
         <Link
           href="/"
           className="type-logo shrink-0 whitespace-nowrap text-text-primary"

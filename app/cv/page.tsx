@@ -8,16 +8,20 @@ export const metadata: Metadata = {
   description: "Education, experience, publications, awards, and news."
 };
 
-type Entry = { date: string; title: string; lines?: string[] };
+type Entry = { date: string; titleKo?: string; linesKo?: string[]; title: string; lines?: string[] };
 
 const education: Entry[] = [
   {
     date: "2022.03 – 2027.02",
+    titleKo: "이화여자대학교 융합콘텐츠학 학사",
+    linesKo: ["기업가정신 복수전공 · 심리학·철학 부전공"],
     title: "Ewha Womans University, B.S. in Content Convergence",
     lines: ["Double Major in Entrepreneurship · Minor in Psychology and Philosophy"]
   },
   {
     date: "2025.03 – 2025.08",
+    titleKo: "베를린자유대학교 교환학생(철학) · 베를린공과대학교 학점 교류",
+    linesKo: ["베를린자유대학교에서 철학 수업을 수강하고, 베를린공과대학교에서 Human Factors 학점을 교류했습니다."],
     title: "Freie Universitat Berlin (Exchange) / TU Berlin (Credit Exchange)",
     lines: ["Philosophy coursework at Freie Universitat Berlin and Human Factors credit exchange at TU Berlin."]
   }
@@ -26,6 +30,8 @@ const education: Entry[] = [
 const research: Entry[] = [
   {
     date: "2026.07 – Present",
+    titleKo: "이화여자대학교 컴퓨터공학과 HCI LAB 학부연구생",
+    linesKo: ["지도교수: 오유란 교수님", "배우의 창의적인 캐릭터 해석을 돕는 알고리즘 시스템을 개발하고 있습니다."],
     title: "Undergraduate Researcher, HCI LAB, Department of Computer Science and Engineering, Ewha Womans University",
     lines: [
       "Advisor: Prof. Uran Oh.",
@@ -34,6 +40,8 @@ const research: Entry[] = [
   },
   {
     date: "2025.10 – 2026.06",
+    titleKo: "삼성서울병원 소아응급의학과 연구원",
+    linesKo: ["지도교수: 손명희 교수님", "소아-소셜로봇 상호작용에서 의료 참여를 높이기 위한 LLM 기반 연구를 수행했습니다."],
     title: "Research Associate, Department of Pediatric Emergency Medicine, Samsung Medical Center",
     lines: [
       "Advisor: Prof. Meong Hi Son.",
@@ -43,9 +51,21 @@ const research: Entry[] = [
 ];
 
 const awards = [
-  { date: "2025.04", text: "ACM CHI 2025 Student Design Competition Finalist" },
-  { date: "2024.12", text: "Minister of Science and ICT Award, XR Device Content Makeathon" },
-  { date: "2022.12", text: "Game Changer Award, Ewha Social Economy Startup Academy" }
+  {
+    date: "2025.04",
+    textKo: "ACM CHI 2025 Student Design Competition 파이널리스트",
+    text: "ACM CHI 2025 Student Design Competition Finalist"
+  },
+  {
+    date: "2024.12",
+    textKo: "XR Device Content Makeathon 과학기술정보통신부 장관상",
+    text: "Minister of Science and ICT Award, XR Device Content Makeathon"
+  },
+  {
+    date: "2022.12",
+    textKo: "이화 소셜이코노미 스타트업 아카데미 Game Changer Award",
+    text: "Game Changer Award, Ewha Social Economy Startup Academy"
+  }
 ];
 
 function Timeline({ entries }: { entries: Entry[] }) {
@@ -55,12 +75,31 @@ function Timeline({ entries }: { entries: Entry[] }) {
         <article key={`${entry.date}-${entry.title}`} className="space-y-1">
           <p className="type-timeline-date text-text-primary">{entry.date}</p>
           <div className="border-l border-border pl-5">
-            <p className="type-timeline-main text-text-primary">{entry.title}</p>
-            {entry.lines?.map((line) => (
-              <p key={line} className="type-timeline-sub mt-1 text-text-primary">
-                {line}
-              </p>
-            ))}
+            {entry.titleKo ? (
+              <>
+                <p className="type-timeline-main text-text-primary">{entry.titleKo}</p>
+                {entry.linesKo?.map((line) => (
+                  <p key={line} className="type-timeline-sub mt-1 text-text-primary">
+                    {line}
+                  </p>
+                ))}
+                <p className="type-timeline-sub mt-3 text-[#6b6b6b]">{entry.title}</p>
+                {entry.lines?.map((line) => (
+                  <p key={line} className="type-timeline-sub mt-1 text-[#6b6b6b]">
+                    {line}
+                  </p>
+                ))}
+              </>
+            ) : (
+              <>
+                <p className="type-timeline-main text-text-primary">{entry.title}</p>
+                {entry.lines?.map((line) => (
+                  <p key={line} className="type-timeline-sub mt-1 text-text-primary">
+                    {line}
+                  </p>
+                ))}
+              </>
+            )}
           </div>
         </article>
       ))}
@@ -111,7 +150,10 @@ export default function CvPage() {
           {awards.map((award) => (
             <li key={award.text} className="flex gap-3">
               <span className="type-timeline-date w-20 shrink-0">{award.date}</span>
-              <span>{award.text}</span>
+              <span>
+                {award.textKo}
+                <span className="mt-1 block text-[#6b6b6b]">{award.text}</span>
+              </span>
             </li>
           ))}
         </ul>
@@ -124,7 +166,7 @@ export default function CvPage() {
               <p className="type-timeline-date text-text-primary">{item.date}</p>
               <div className="border-l border-border pl-5">
                 <p className="type-timeline-main text-text-primary">{item.textKr}</p>
-                <p className="type-timeline-sub mt-1 text-text-primary">{item.textEn}</p>
+                <p className="type-timeline-sub mt-1 text-[#6b6b6b]">{item.textEn}</p>
                 {item.linkUrl ? (
                   <a
                     href={item.linkUrl}
