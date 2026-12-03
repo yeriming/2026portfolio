@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 const stories = [
@@ -40,21 +39,11 @@ const ctaClass = "type-cta underline underline-offset-4 text-text-primary";
 export default function AboutPage() {
   return (
     <div className="page-shell">
-      <section className="content-zone content-grid-main gap-12 md:gap-14">
-        <aside className="flex items-start justify-start p-1 md:p-2">
-          <div className="relative aspect-[3/4] w-56 sm:w-64 md:w-72">
-            <div className="absolute inset-0 overflow-hidden border border-border/60 bg-white">
-              <Image src="/images/profile.JPG" alt="Yerim Lee profile photo" fill className="object-cover" priority />
-            </div>
-          </div>
-        </aside>
-
-        <div className="flex flex-col justify-center md:pt-1">
-          <h1 className="page-title type-page-title text-text-primary">
-            I&apos;ve always loved stepping into{" "}
-            <span className="bg-primary px-1 text-black">other worlds</span>.
-          </h1>
-        </div>
+      <section className="content-zone">
+        <h1 className="page-title type-page-title text-text-primary">
+          I&apos;ve always loved stepping into{" "}
+          <span className="bg-primary px-1 text-black">other worlds</span>.
+        </h1>
       </section>
 
       <section className="mt-16 space-y-16 border-t border-border pt-14">

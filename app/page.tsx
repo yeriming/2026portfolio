@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import WorkCard from "@/components/WorkCard";
 import { projects } from "@/data/projects";
@@ -63,33 +64,42 @@ export default function HomePage() {
 
   return (
     <div className="page-shell">
-      <section className="content-zone" aria-labelledby="hero">
-        <h1 id="hero" className="page-title type-page-title text-text-primary">
-          Hi, I am Yerim.
-          <br />
-          I design ways to step into the <span className="bg-primary px-1 text-black">worlds you love</span>.
-        </h1>
-        <div className="type-body mt-6 max-w-3xl space-y-6 text-text-primary">
-          <p>
-            허구인 줄 알면서도 그 세계에 진심이 되는 순간을 좋아합니다. 세계가 허구여도 그 안에서 느끼는 감정은
-            진짜라고 믿습니다. 사람들이 무엇에 몰입하는지 이해하고, 경험으로 기획하고, 직접 만듭니다.
+      <section className="content-zone content-grid-main gap-12 md:gap-14" aria-labelledby="hero">
+        <aside className="flex items-start justify-start p-1 md:p-2">
+          <div className="relative aspect-[3/4] w-56 sm:w-64 md:w-72">
+            <div className="absolute inset-0 overflow-hidden border border-border/60 bg-white">
+              <Image src="/images/profile.JPG" alt="Yerim Lee profile photo" fill className="object-cover" priority />
+            </div>
+          </div>
+        </aside>
+
+        <div className="flex flex-col justify-center md:pt-1">
+          <h1 id="hero" className="page-title type-page-title text-text-primary">
+            Hi, I am Yerim.
+            <br />
+            I design ways to step into the <span className="bg-primary px-1 text-black">worlds you love</span>.
+          </h1>
+          <div className="type-body mt-6 max-w-3xl space-y-6 text-text-primary">
+            <p>
+              사람들이 무엇에 마음을 빼앗기고, 어떻게 자신만의 이야기를 만들어가는지 탐구합니다. 인간에 대한 이해를
+              바탕으로 콘텐츠와 기술의 경계를 넘나들며 새로운 경험을 설계합니다.
+            </p>
+            <p>
+              I&apos;m curious about what captivates people and how they make stories their own. Grounded in an
+              understanding of human experience, I design across the boundaries of content and technology.
+            </p>
+          </div>
+          <p className="type-timeline-date mt-6 text-text-primary">
+            AI Experience · Content &amp; Service Planning · Human–AI Interaction
           </p>
-          <p>
-            I love the moment when someone takes a fictional world seriously, knowing it is fictional. The world may be
-            made up, but the feelings inside it are real. I study what draws people in, plan the experience, and build
-            it.
-          </p>
-        </div>
-        <p className="type-timeline-date mt-6 text-text-primary">
-          AI Experience · Content &amp; Service Planning · Human–AI Interaction
-        </p>
-        <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
-          <Link href="/work" className={ctaClass}>
-            View Selected Work →
-          </Link>
-          <Link href="/about" className={ctaClass}>
-            About Me →
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+            <Link href="/work" className={ctaClass}>
+              View Selected Work →
+            </Link>
+            <Link href="/about" className={ctaClass}>
+              About Me →
+            </Link>
+          </div>
         </div>
       </section>
 

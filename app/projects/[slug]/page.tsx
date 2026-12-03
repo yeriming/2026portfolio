@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ProjectOverview from "@/components/ProjectOverview";
 import { projects } from "@/data/projects";
 
 type ProjectDetailPageProps = {
@@ -117,6 +118,7 @@ export default function ProjectDetailPage({ params }: ProjectDetailPageProps) {
           <p className="type-timeline-main text-text-primary">{koreanSummary}</p>
           <p className="type-timeline-sub text-text-primary">{project.summary}</p>
         </div>
+        <ProjectOverview project={project} />
       </section>
 
       <section className="content-zone py-12">
@@ -149,10 +151,10 @@ export default function ProjectDetailPage({ params }: ProjectDetailPageProps) {
 
       <div className="content-zone">
         <Link
-          href="/"
+          href="/work"
           className="type-cta text-black hover:!text-black"
         >
-          ← Back to Projects
+          ← Back to Work
         </Link>
       </div>
     </div>
