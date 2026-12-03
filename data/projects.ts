@@ -473,5 +473,93 @@ export const projects: Project[] = [
       result:
         "1차 광고에서 상담 클릭당 비용(CPA)을 목표 대비 약 79% 낮춰 KPI를 달성했습니다(상담 클릭 기준, 표본이 작아 경향으로 해석). 소재 A/B에서는 스위스뷰 비강조 소재의 링크 CTR이 약 34% 높아 가설과 반대 결과가 나왔고, 회고에서 변수 분리가 안 된 소재 설계를 원인으로 정리했습니다. 이를 바탕으로 관계 강조 여부만 달라지는 2차 소재를 제작해 집행했고, 2차는 진행 중입니다."
     }
+  },
+  {
+    projectType: "personal",
+    showInGallery: false,
+    galleryOrder: 14,
+    projectsThumbnail: "/images/jeonsim-grid.jpg",
+    galleryThumbnail: "/images/jeonsim-grid.jpg",
+    galleryImages: [
+      "/images/coloring/jeonsim-01-exhibit.jpg",
+      "/images/coloring/jeonsim-06-tray-ar.jpg",
+      "/images/coloring/jeonsim-02-cards.jpg",
+      "/images/coloring/jeonsim-03-ar.jpg",
+      "/images/coloring/jeonsim-04-guide.png",
+      "/images/coloring/jeonsim-05-card.png"
+    ],
+    slug: "jeonsim-cheongchun-manchan",
+    title: "전심전력 청춘만찬: 급식 카드 AR 체험",
+    period: "2024.05 – 2024.08",
+    tags: ["UX Design", "AR"],
+    summary:
+      "학창 시절 급식 메뉴 12종을 게임 카드로 만들고, 카드 뒷면 QR을 찍으면 급식판 위에 3D 메뉴가 AR로 나타나는 전시 체험을 기획하고 제작했습니다.",
+    description: {
+      background:
+        "이화여대 전시 동아리 Color:ing 9기 전시 \"전심전력 청춘예찬\"(2024.08.03~04)의 개인작입니다. 같은 청춘을 보낸 관람객이 공통으로 공유하는 기억으로 학교 급식을 골라, 청춘을 관람객 각자의 경험과 연결했습니다.",
+      role:
+        "개인작으로 기획, 카드 디자인, 3D 모델링, AR 구현, 체험 동선과 안내문 설계를 진행했습니다.",
+      process:
+        "급식 메뉴 12종을 감정 속성, 스탯, 계열을 가진 게임 카드로 해석하고, 카드 뒷면 QR로 메뉴별 3D 모델을 AR로 불러오게 했습니다. 체험 안내는 학교 가정통신문 형식으로 만들어 세계관을 유지하면서 카드 뽑기, QR 인식, 카메라 권한 허용 같은 5단계를 한 장에 전달했습니다.",
+      result:
+        "관람객이 급식의 추억을 꺼내며 \"그땐 급식 하나에도 전심전력이었는데\"라고 말했고, 전심전력이었던 관람객의 청춘이 닿았다고 느꼈습니다."
+    }
+  },
+  {
+    projectType: "personal",
+    showInGallery: false,
+    galleryOrder: 15,
+    projectsThumbnail: "/images/gaenjigaeng-grid.jpg",
+    galleryThumbnail: "/images/gaenjigaeng-grid.jpg",
+    galleryImages: [
+      "/images/coloring/gaenjigaeng-01-exhibit.jpg",
+      "/images/coloring/gaenjigaeng-02-buttons.jpg",
+      "/images/coloring/gaenjigaeng-03-guide.png"
+    ],
+    slug: "gaenjigaeng-hipgaeng-dosa",
+    title: "갠지갱! 힙갱도사 납시오: 국악 인터랙티브 미디어 아트",
+    period: "2023.09 – 2024.02",
+    tags: ["UX Design", "Interactive Media"],
+    summary:
+      "관객이 3색 버튼을 누르면 국악 악기 소리와 그래픽이 반응하고, 도술서를 따라 읽으며 \"힙갱도사\"가 되어 보는 인터랙티브 미디어 아트를 기획하고 제작했습니다.",
+    description: {
+      background:
+        "이화여대 전시 동아리 Color:ing 8기 전시 \"현실의 히어로\"의 개인작입니다. 국악의 아름다움이 우리의 일상을 아름답게 만들어 줄 수 있는 힘을 히어로에 비유해 체험으로 보여 주고자 했습니다.",
+      role:
+        "작품 기획, 도술서 스토리텔링, Arduino 입력 설계, TouchDesigner 구현, 사운드 구성을 혼자 진행했습니다.",
+      process:
+        "초음파, 모션, 온습도 센서를 차례로 실험한 뒤 관객이 쉽게 조작하고 결과를 바로 볼 수 있도록 3색 버튼과 터치 센서 입력으로 정리했습니다. 꽹과리, 장구, 북, 징을 4방위 신수와 천둥번개, 비, 구름, 바람에 대응시켜 관객이 도술서를 순서대로 읽으며 체험하게 했고, 관람 가이드가 이야기이면서 사용 설명서 역할을 하도록 설계했습니다.",
+      result:
+        "관객이 \"국악이 이토록 매력 있는 음악인지 처음 알았다\"고 말했고, 국악의 아름다움이 관객에게 닿았다고 느꼈습니다."
+    }
+  },
+  {
+    projectType: "personal",
+    showInGallery: false,
+    galleryOrder: 16,
+    projectsThumbnail: "/images/train-grid.jpg",
+    galleryThumbnail: "/images/train-grid.jpg",
+    galleryImages: [
+      "/images/coloring/train-01-play.jpg",
+      "/images/coloring/train-02-poster.jpg",
+      "/images/coloring/train-03-sticker.jpg",
+      "/images/coloring/train-04-card.jpg"
+    ],
+    slug: "train-of-danger",
+    title: "위험한 열차: 지하철 1호선 빌런 텍스트 노벨 게임",
+    period: "2023.12 – 2024.02",
+    tags: ["Game", "Storytelling"],
+    summary:
+      "\"지하철 1호선 빌런\" 밈을 소재로, 빌런을 퇴치하거나 회개시키며 엔딩을 맞는 선택형 텍스트 노벨 게임을 팀으로 만들고 굿즈와 전시 공간까지 하나의 세계관으로 연결했습니다.",
+    description: {
+      background:
+        "이화여대 전시 동아리 Color:ing 8기 전시 \"현실의 히어로\"의 팀 프로젝트(4인)입니다. 모두가 아는 밈을 다른 방향으로 바라볼 계기를 주고, 전시 공간과 게임과 굿즈가 하나의 이야기로 이어지는 관람 경험을 목표로 했습니다.",
+      role:
+        "팀 리더 겸 PM으로 팀원 모집과 일정 조율을 맡았고, Ren'Py로 게임을 개발했으며 전체 스토리텔링과 굿즈를 기획했습니다. 캐릭터와 배경 그래픽은 팀원이 제작했습니다.",
+      process:
+        "기획, 디자인, 개발을 순차로 진행했고, 빌런마다 퇴치와 회개 선택지를 두어 전부 퇴치, 전부 회개, 그 외 엔딩으로 분기했습니다. 기획서에는 대사별 BGM, 표정 변화, 분기 조건 같은 구현 정보가 빠져 있어 개발 단계에서 확인이 필요했고, 이를 요구사항 표로 정리해 팀에 공유해 해결했습니다. 게임 속 요소를 투명 포카와 띠부 스티커 굿즈로 옮겼습니다.",
+      result:
+        "관람객들이 전시 공간, 게임, 굿즈가 하나로 연결되어 스토리를 더 잘 느낄 수 있었고, 모두가 아는 1호선 밈이 재미있게 녹아 있다고 말했습니다."
+    }
   }
 ];
