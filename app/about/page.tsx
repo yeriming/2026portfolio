@@ -78,8 +78,9 @@ export default function AboutPage() {
 
       <section className="content-zone mt-20 border-t border-border pt-14">
         <p className="page-title type-page-title text-text-primary">
-          <span className="bg-primary px-1 text-black">The worlds may be fictional,</span> but what we feel in them is
-          real.
+          <span className="bg-primary px-1 text-black">The worlds may be fictional,</span>
+          <br />
+          but what we feel in them is real.
         </p>
         <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
           <Link href="/work" className={ctaClass}>

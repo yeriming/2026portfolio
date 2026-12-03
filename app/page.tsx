@@ -174,8 +174,10 @@ export default function HomePage() {
         <h2 id="more-about-me" className="type-section-title text-text-primary">
           A Little More About Me
         </h2>
-        <p className="type-page-title mt-4 text-text-primary">
-          콘텐츠를 사랑하는 사람에서, 누군가가 사랑할 세계를 만드는 사람으로.
+        <p className="type-page-title mt-4 text-text-primary" style={{ wordBreak: "keep-all" }}>
+          콘텐츠를 사랑하는 사람에서,
+          <br />
+          누군가가 사랑할 세계를 만드는 사람으로.
         </p>
         <p className="type-body mt-4 max-w-3xl text-text-primary">
           어린 시절 로블록스에서 매번 다른 삶을 살아 보던 아이는, 지금 누군가가 새로운 세계에 들어갈 수 있는 길을
