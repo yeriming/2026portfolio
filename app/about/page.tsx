@@ -20,22 +20,33 @@ export default function AboutPage() {
           <h1 className="page-title type-page-title text-text-primary">
             Hi, I am Yerim.
             <br />
-            I design <span className="bg-primary px-1 text-black">human-centered AI</span> experiences.
+            I design ways to step into the <span className="bg-primary px-1 text-black">worlds you love</span>.
           </h1>
-          <div className="type-body mt-6 w-full max-w-3xl space-y-4 text-text-primary">
-            <p>
-              저는 AI를 더 인간 중심적이고, 이해 가능하며, 정서적으로 의미 있는 경험으로 만드는 인터랙션 디자이너입니다.
-              디자인 리서치, 경험 전략, 프로토타이핑을 바탕으로 사용자가 이해하고 신뢰하며 몰입할 수 있는 AI 상호작용을
-              설계하며, 헬스케어, 소셜 로봇, XR 영역에서 복잡한 기술을 직관적인 사용자 여정, 인터페이스, 그리고 서사적
-              경험으로 번역하는 작업을 하고 있습니다.
-            </p>
-            <p>
-              I am an interaction designer exploring how AI can become more human-centered, legible, and emotionally
-              meaningful in everyday life. My work combines design research, experience strategy, and prototyping to
-              shape AI interactions that people can understand, trust, and engage with. Across healthcare, social
-              robotics, and XR, I translate complex technologies into intuitive user journeys, tangible interfaces, and
-              thoughtful narratives.
-            </p>
+          <div className="type-body mt-6 w-full max-w-3xl space-y-8 text-text-primary">
+            <div className="space-y-4">
+              <p>
+                허구인 줄 알면서도 그 세계에 진심이 되는 순간을 좋아합니다. 세계가 허구여도 그 안에서 느끼는 감정은
+                진짜라고 믿습니다.
+              </p>
+              <p>
+                저는 AI 캐릭터가 단순한 대화 상대를 넘어 사용자가 사랑하는 세계의 일부가 되는 경험을 만듭니다.
+                캐릭터가 우리의 이야기를 기억하고, 팬이 이야기를 소비하는 데 그치지 않고 직접 연출할 때, 사람들은 그
+                세계에서 새로운 자신을 발견합니다. 그 순간을 위해 사람들이 무엇에 몰입하는지 이해하고, 경험으로
+                기획하고, 직접 만듭니다.
+              </p>
+            </div>
+            <div className="space-y-4">
+              <p>
+                I love the moment when someone takes a fictional world seriously, knowing it is fictional. The world may
+                be made up, but the feelings inside it are real.
+              </p>
+              <p>
+                I create experiences where an AI character becomes more than a conversation partner and turns into part
+                of the world people love. When a character remembers our story, and fans direct it instead of only
+                consuming it, people discover a new version of themselves there. For that moment, I study what draws
+                people in, plan the experience, and build it.
+              </p>
+            </div>
           </div>
         </div>
       </section>

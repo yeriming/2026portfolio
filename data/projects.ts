@@ -414,5 +414,64 @@ export const projects: Project[] = [
         "The final concept, XR-ay, defined a contamination prevention feedback system that supports real-time recognition and preemptive correction of risky actions, with a clear pathway from simulation-based prototype evaluation to integration with practical XR surgical workflows."
     },
     pdfLink: "/docs/xr-ay-2024.pdf"
+  },
+  {
+    projectType: "coursework",
+    showInGallery: false,
+    galleryOrder: 12,
+    projectsThumbnail: "/images/abit-grid.png",
+    galleryThumbnail: "/images/abit-grid.png",
+    galleryImages: [
+      "/images/abit/abit-07-home.jpg",
+      "/images/abit/abit-01-process.png",
+      "/images/abit/abit-02-scenario.png",
+      "/images/abit/abit-03-keyring.png",
+      "/images/abit/abit-04-map.jpg",
+      "/images/abit/abit-05-select.jpg",
+      "/images/abit/abit-06-editor.jpg"
+    ],
+    slug: "abit",
+    title: "abit: 취향이 담긴 일상 블로그 글쓰기를 위한 키링과 앱 인터페이스",
+    period: "2026.09 – 2026.12",
+    tags: ["Research", "UX Design"],
+    summary:
+      "블로그를 더 쉽게 작성하고 싶은 사람들을 위해, 외출 중 기억할 순간을 남기는 키링과 흩어진 사진·음성·메모를 한 소재로 모아 글로 엮게 돕는 앱을 설계했습니다.",
+    description: {
+      background:
+        "일상 경험을 블로그 글로 옮기려면 사진을 다시 찾고, 당시 상황을 되짚고, 글 주제에 맞는 자료를 골라야 합니다. 최근 글쓰기를 미룬 20대 여성 30명을 설문한 결과 29명이 사진을 찍었지만 14명은 자료를 고르고 정리하는 번거로움 때문에 글쓰기를 멈췄습니다. 인터뷰에서는 사진만으로는 당시를 떠올리기 어려워 메신저, SNS, 지도를 다시 뒤진다는 점을 확인했습니다.",
+      role:
+        "혼자 진행한 학사 졸업 프로젝트로, 문헌·서비스 조사, 설문과 FGI, 디자인 목표 도출, 키링과 앱 설계, 프로토타입 제작, 사용성 평가와 Amplitude 분석까지 전 과정을 맡았습니다.",
+      process:
+        "설문 30명과 FGI 6명의 조사에서 세 가지 디자인 목표를 도출했습니다. 기억할 시점을 직접 표시하게 하고, 자료를 경험 단위로 찾게 하고, 글의 주제와 구성은 작성자가 정하게 합니다. 키링은 시점 표시와 짧은 음성 기록을 맡고, 앱은 시간과 장소를 기준으로 사진, 음성, 메모를 소재로 묶어 보여 주며 작성자가 고르고 배열해 직접 쓰게 합니다. 프로토타입에는 Amplitude를 연결해 소재 선택, 자료 삭제와 순서 변경, 글 입력, 등록 등 참가자의 조작을 이벤트로 수집했습니다.",
+      result:
+        "참가자 6명 모두 소재를 선택해 글쓰기를 시작했고 글에 담은 자료는 평균 7.2개였습니다. 5명이 글을 등록했으며 평균 7.9분이 걸렸습니다. 5명이 자료를 삭제하고 5명이 작성 중 자료를 불러와 필요한 자료만 추려 자기 말로 썼고, 이 과정에서 제목과 말투, 글의 구성에 각자의 취향이 드러났습니다. 편집 중 글이 사라지는 문제와 카드 문구를 바로 수정할 수 없는 점은 개선점으로 확인했습니다."
+    }
+  },
+  {
+    projectType: "coursework",
+    showInGallery: false,
+    galleryOrder: 13,
+    projectsThumbnail: "/images/romanticeuro-grid.jpg",
+    galleryThumbnail: "/images/romanticeuro-grid.jpg",
+    galleryImages: [
+      "/images/romanticeuro/reels-01-swissview.jpg",
+      "/images/romanticeuro/reels-02-relationship.jpg"
+    ],
+    slug: "romanticeuro-ads",
+    title: "로맨틱유로 Meta 릴스 광고 퍼포먼스 마케팅",
+    period: "2026.11 – 2026.12",
+    tags: ["Marketing", "Research"],
+    summary:
+      "유럽 세미패키지 여행사와 협업해 실제 Meta 릴스 광고를 집행하며, 광고 가설을 세우고 소재 영상을 직접 제작하고 랜딩 페이지 행동 데이터로 검증한 산학협력 프로젝트입니다.",
+    description: {
+      background:
+        "여행사 대표님이 통합문의에 어떤 문의가 섞였는지 확인하기 어렵다고 해서 목표 지표를 카톡 상담 버튼 클릭으로 바꿨고, 광고할 상품과 소재의 차별점을 데이터로 정해야 했습니다.",
+      role:
+        "팀 프로젝트(5인)에서 전체 가설과 광고 기획 정리, 광고 소재 영상 전부 제작, 랜딩 페이지 계측 요구사항 정의와 집계 기준 정리를 맡았습니다. 계측 코드는 AI 도구를 활용해 구현했고, 무엇을 측정할지 정하고 결과를 검증하는 일은 직접 했습니다.",
+      process:
+        "팀원들의 광고 분석, 홈페이지·경쟁사 분석, 시장 조사를 통합해 상품과 소재 A/B 주제를 정했습니다. 스위스뷰 소재의 성과가 저조하자 저는 여행지 키워드의 영향을, 팀원은 실험 설계의 문제를 제기했고, 두 의견을 종합해 기존 실험으로는 스위스뷰 자체의 매력도를 판단하기 어렵다는 결론을 냈습니다. 같은 데이터를 두고 팀원 분석과 집계 결과가 다를 때는 집계 범위를 광고 세트 기간으로 짚어 기준을 하나로 통일했습니다.",
+      result:
+        "1차 광고에서 상담 클릭당 비용(CPA)을 목표 대비 약 79% 낮춰 KPI를 달성했습니다(상담 클릭 기준, 표본이 작아 경향으로 해석). 소재 A/B에서는 스위스뷰 비강조 소재의 링크 CTR이 약 34% 높아 가설과 반대 결과가 나왔고, 회고에서 변수 분리가 안 된 소재 설계를 원인으로 정리했습니다. 이를 바탕으로 관계 강조 여부만 달라지는 2차 소재를 제작해 집행했고, 2차는 진행 중입니다."
+    }
   }
 ];
