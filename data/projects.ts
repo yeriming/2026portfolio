@@ -233,20 +233,20 @@ export const projects: Project[] = [
       "/images/fictory-detail/fictory-187.png"
     ],
     slug: "fictory",
-    title: "Fictory",
+    title: "Nworld",
     period: "2026.05 – 2026.06",
     tags: ["Research", "UX Design", "AI"],
     summary:
       "A mobile-first AI fandom storytelling platform where users co-create episodic chat narratives with character agents, switch scene cards in real time, and compose participatory story arcs through interactive dialogue and recommendation flows.",
     description: {
       background:
-        "Fictory addresses the gap between passive content consumption and active narrative participation in fandom communities. The project explores how AI-native storytelling interfaces can support emotionally engaging, user-driven story construction while preserving coherence and character voice.",
+        "Nworld addresses the gap between passive content consumption and active narrative participation in fandom communities. The project explores how AI-native storytelling interfaces can support emotionally engaging, user-driven story construction while preserving coherence and character voice.",
       role:
         "I led the end-to-end UX concept and interaction design direction, including fan behavior insight synthesis, narrative flow design, character-agent interaction patterns, and mobile interface strategy for episodic storytelling.",
       process:
         "The workflow combined competitive analysis, fandom journey mapping, scenario prototyping, and iterative interaction testing. Key features were refined around AI character recommendation, chat-based scene progression, and card-driven narrative branching to balance creative freedom with story continuity.",
       result:
-        "The resulting concept defines a scalable product direction for AI-powered fandom storytelling, with validated UX hypotheses on immersion, creative agency, and replayability. Fictory is currently being advanced toward higher-fidelity prototype evaluation."
+        "The resulting concept defines a scalable product direction for AI-powered fandom storytelling, with validated UX hypotheses on immersion, creative agency, and replayability. Nworld is currently being advanced toward higher-fidelity prototype evaluation."
     }
   },
   {

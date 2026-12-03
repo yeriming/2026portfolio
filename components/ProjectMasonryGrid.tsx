@@ -1,43 +1,6 @@
 import Link from "next/link";
 import { projects } from "@/data/projects";
-
-function getYouTubeThumbUrl(url: string) {
-  try {
-    const parsed = new URL(url);
-
-    if (parsed.hostname.includes("youtu.be")) {
-      const id = parsed.pathname.replace("/", "");
-      return id ? `https://img.youtube.com/vi/${id}/hqdefault.jpg` : null;
-    }
-
-    if (parsed.hostname.includes("youtube.com")) {
-      const id = parsed.searchParams.get("v");
-      return id ? `https://img.youtube.com/vi/${id}/hqdefault.jpg` : null;
-    }
-  } catch {
-    return null;
-  }
-
-  return null;
-}
-
-function getProjectThumb(project: (typeof projects)[number]) {
-  if (project.projectsThumbnail) return project.projectsThumbnail;
-  if (project.projectsThumbnailYouTubeUrl) return getYouTubeThumbUrl(project.projectsThumbnailYouTubeUrl);
-  if (project.galleryThumbnail) return project.galleryThumbnail;
-  if (project.galleryThumbnailYouTubeUrl) return getYouTubeThumbUrl(project.galleryThumbnailYouTubeUrl);
-  if (project.thumbnail) return project.thumbnail;
-  if (project.thumbnailYouTubeUrl) return getYouTubeThumbUrl(project.thumbnailYouTubeUrl);
-  if (project.galleryImages && project.galleryImages.length > 0) return project.galleryImages[0];
-  return null;
-}
-
-function periodToSortableValue(period: string) {
-  const [start] = period.split("–").map((item) => item.trim());
-  const match = start.match(/(\d{4})\.(\d{2})/);
-  if (!match) return 0;
-  return Number(match[1]) * 100 + Number(match[2]);
-}
+import { getProjectThumb, periodToSortableValue } from "@/lib/projectUtils";
 
 export default function ProjectMasonryGrid() {
   const sortedProjects = [...projects]

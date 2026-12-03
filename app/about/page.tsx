@@ -1,120 +1,104 @@
-"use client";
-
 import Image from "next/image";
+import Link from "next/link";
+
+const stories = [
+  {
+    no: "01",
+    title: "Living Other Lives",
+    body: "어린 시절 로블록스에서 피자를 배달하고, 자연재해에서 살아남고, 아기를 돌보며 매번 새로운 삶을 경험했습니다. 로블록스는 내가 어떤 사람이 될 수 있는지 탐색하는 수많은 가능세계였습니다.",
+    images: [] as { src: string; alt: string }[]
+  },
+  {
+    no: "02",
+    title: "Loving Fictional Worlds",
+    body: "애니메이션과 게임, 일본 서브컬처를 즐기며 허구의 세계에 애정을 느꼈고, 팬덤을 통해 그 세계가 새로운 관계와 창작으로 확장되는 경험을 했습니다.",
+    images: []
+  },
+  {
+    no: "03",
+    title: "Understanding Why We Care",
+    body: "융합콘텐츠학을 공부하며 콘텐츠를 직접 제작했고, 인간이 무엇에 애정을 느끼고 몰입하는지 이해하기 위해 철학과 심리학을 부전공했습니다.",
+    images: [
+      { src: "/images/coloring/gaenjigaeng-01-exhibit.jpg", alt: "갠지갱! 힙갱도사 납시오 전시 전경" },
+      { src: "/images/coloring/train-01-play.jpg", alt: "위험한 열차 게임 화면" }
+    ]
+  },
+  {
+    no: "04",
+    title: "Creating Worlds for Others",
+    body: "게임, 인터랙티브 미디어, XR, AI 캐릭터, 피지컬 프로덕트 등 다양한 매체를 통해 누군가가 새로운 세계에 들어가 자신만의 경험을 만들어갈 수 있도록 설계하고 있습니다.",
+    images: [
+      { src: "/images/fictory-grid.png", alt: "Nworld" },
+      { src: "/images/abit-grid.png", alt: "abit" },
+      { src: "/images/le-petit-care-grid.png", alt: "Le Petit Care" }
+    ]
+  }
+];
+
+const ctaClass = "type-cta underline underline-offset-4 text-text-primary";
 
 export default function AboutPage() {
-  const profileSrc = "/images/profile.JPG";
-
   return (
     <div className="page-shell">
       <section className="content-zone content-grid-main gap-12 md:gap-14">
         <aside className="flex items-start justify-start p-1 md:p-2">
           <div className="relative aspect-[3/4] w-56 sm:w-64 md:w-72">
             <div className="absolute inset-0 overflow-hidden border border-border/60 bg-white">
-              <Image src={profileSrc} alt="Yerim Lee profile photo" fill className="object-cover" priority />
+              <Image src="/images/profile.JPG" alt="Yerim Lee profile photo" fill className="object-cover" priority />
             </div>
           </div>
         </aside>
 
         <div className="flex flex-col justify-center md:pt-1">
           <h1 className="page-title type-page-title text-text-primary">
-            Hi, I am Yerim.
-            <br />
-            I design ways to step into the <span className="bg-primary px-1 text-black">worlds you love</span>.
+            I&apos;ve always loved stepping into{" "}
+            <span className="bg-primary px-1 text-black">other worlds</span>.
           </h1>
-          <div className="type-body mt-6 w-full max-w-3xl space-y-8 text-text-primary">
-            <div className="space-y-4">
-              <p>
-                허구인 줄 알면서도 그 세계에 진심이 되는 순간을 좋아합니다. 세계가 허구여도 그 안에서 느끼는 감정은
-                진짜라고 믿습니다.
-              </p>
-              <p>
-                저는 AI 캐릭터가 단순한 대화 상대를 넘어 사용자가 사랑하는 세계의 일부가 되는 경험을 만듭니다.
-                캐릭터가 우리의 이야기를 기억하고, 팬이 이야기를 소비하는 데 그치지 않고 직접 연출할 때, 사람들은 그
-                세계에서 새로운 자신을 발견합니다. 그 순간을 위해 사람들이 무엇에 몰입하는지 이해하고, 경험으로
-                기획하고, 직접 만듭니다.
-              </p>
-            </div>
-            <div className="space-y-4">
-              <p>
-                I love the moment when someone takes a fictional world seriously, knowing it is fictional. The world may
-                be made up, but the feelings inside it are real.
-              </p>
-              <p>
-                I create experiences where an AI character becomes more than a conversation partner and turns into part
-                of the world people love. When a character remembers our story, and fans direct it instead of only
-                consuming it, people discover a new version of themselves there. For that moment, I study what draws
-                people in, plan the experience, and build it.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-      <section className="content-zone mt-16 border-t border-border pt-14">
-        <div className="content-grid-main gap-8 md:gap-14">
-          <div className="md:pt-1">
-            <h2 className="type-section-title text-text-primary">Experience</h2>
-          </div>
-          <div className="space-y-8">
-            <article className="timeline-row">
-              <p className="type-timeline-date text-text-primary">2026.07 – Present</p>
-              <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">
-                  Undergraduate Researcher, HCI LAB, Department of Computer Science and Engineering, Ewha Womans University
-                </p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Advisor: Prof. Uran Oh.
-                </p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Developing an algorithmic system to support actors&apos; creative character interpretation.
-                </p>
-              </div>
-            </article>
-            <article className="timeline-row">
-              <p className="type-timeline-date text-text-primary">2025.10 – 2026.06</p>
-              <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">
-                  Research Associate, Department of Pediatric Emergency Medicine, Samsung Medical Center
-                </p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Advisor: Prof. Meong Hi Son.
-                </p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  LLM-based research on pediatric-social robot interaction to enhance healthcare engagement.
-                </p>
-              </div>
-            </article>
-          </div>
         </div>
       </section>
 
-      <section className="content-zone mt-16 border-t border-border pt-14 scroll-mt-28">
-        <div className="content-grid-main gap-8 md:gap-14">
-          <div className="md:pt-1">
-            <h2 className="type-section-title text-text-primary">Education</h2>
-          </div>
-          <div className="space-y-8">
-            <article className="timeline-row">
-              <p className="type-timeline-date text-text-primary">2022.03 – 2027.02</p>
-              <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">Ewha Womans University, B.S. in Content Convergence</p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Double Major in Entrepreneurship · Minor in Psychology and Philosophy
-                </p>
-              </div>
-            </article>
+      <section className="mt-16 space-y-16 border-t border-border pt-14">
+        {stories.map((story) => (
+          <article key={story.no} className="grid gap-4 md:grid-cols-[220px_1fr] md:gap-10">
+            <div>
+              <p className="type-meta text-text-primary">{story.no}</p>
+              <h2 className="type-section-title text-text-primary">{story.title}</h2>
+            </div>
+            <div>
+              <p className="type-body max-w-3xl text-text-primary">{story.body}</p>
+              {story.images.length > 0 ? (
+                <div
+                  className={`mt-5 grid gap-3 ${story.images.length === 3 ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2"}`}
+                >
+                  {story.images.map((image) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={image.src}
+                      src={image.src}
+                      alt={image.alt}
+                      loading="lazy"
+                      className={`w-full object-cover ${story.images.length === 3 ? "aspect-square" : "aspect-[4/3]"}`}
+                    />
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </article>
+        ))}
+      </section>
 
-            <article className="timeline-row">
-              <p className="type-timeline-date text-text-primary">2025.03 – 2025.08</p>
-              <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">Freie Universitat Berlin (Exchange) / TU Berlin (Credit Exchange)</p>
-                <p className="type-timeline-sub mt-1 text-text-primary">
-                  Philosophy coursework at Freie Universitat Berlin and Human Factors credit exchange at TU Berlin.
-                </p>
-              </div>
-            </article>
-          </div>
+      <section className="content-zone mt-20 border-t border-border pt-14">
+        <p className="page-title type-page-title text-text-primary">
+          <span className="bg-primary px-1 text-black">The worlds may be fictional,</span> but what we feel in them is
+          real.
+        </p>
+        <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+          <Link href="/work" className={ctaClass}>
+            View Work →
+          </Link>
+          <Link href="/cv" className={ctaClass}>
+            CV →
+          </Link>
         </div>
       </section>
     </div>

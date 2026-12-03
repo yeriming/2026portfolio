@@ -5,6 +5,14 @@ export default function nextConfig(phase) {
 
   /** @type {import('next').NextConfig} */
   return {
+    async redirects() {
+      return [
+        { source: "/archive", destination: "/work", permanent: false },
+        { source: "/projects", destination: "/work", permanent: false },
+        { source: "/news", destination: "/cv#news", permanent: false },
+        { source: "/publications", destination: "/cv#publications", permanent: false }
+      ];
+    },
     // Separate dev artifacts from production build artifacts
     // so running build/start does not corrupt a running dev server cache.
     distDir: isDev ? ".next-dev" : ".next",

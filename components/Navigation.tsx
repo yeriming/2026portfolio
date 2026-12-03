@@ -3,10 +3,10 @@
 import Link from "next/link";
 
 const navItems = [
-  { href: "/", label: "About me" },
-  { href: "/archive", label: "Projects" },
-  { href: "/news", label: "News" },
-  { href: "/publications", label: "Awards & Publications" },
+  { href: "/", label: "Home" },
+  { href: "/work", label: "Work" },
+  { href: "/about", label: "About" },
+  { href: "/cv", label: "CV" },
   { href: "/contact", label: "Contact" }
 ];
 
