@@ -547,36 +547,164 @@ export const projectText: Record<string, ProjectText> = {
   "nh-open-innovation": {
     title: l("NH농협은행 AI·디지털자산 오픈이노베이션 딜소싱", "NH NongHyup Bank: Open Innovation Deal Sourcing in AI and Digital Assets"),
     type: l("산학협력 · 벤처투자 동향 분석", "Industry partnership · Venture investment research"),
-    oneLiner: l("은행의 업무를 먼저 이해하고 AI·디지털자산 협력 기회를 조사", "Studying the bank's work first, then looking for AI and digital asset partnerships"),
-    role: l("조직·기업 조사, 투자 동향 DB, 규제 검토", "Organization and company research, investment database, regulation review"),
-    team: l("팀 프로젝트 · 진행 중", "Team project · In progress"),
+    oneLiner: l("은행 업무 분석을 바탕으로 AI·디지털자산 협력 기업 발굴", "Sourcing AI and digital asset partners based on an analysis of the bank's work"),
+    role: l("은행 내부 분석, 투자 동향 조사, 평가 기준 설계, 후보 기업 조사·컨택·인터뷰", "Internal analysis of the bank, investment research, scoring criteria, candidate research, outreach and interviews"),
+    team: l("8인 팀 · 진행 중", "8 members · In progress"),
     contributions: [
-      l("은행의 조직·업무와 기존 협력 현황 조사", "Researched the bank's organization, operations, and existing partnerships"),
-      l("해외 투자 동향과 배정 기업 276곳 조사", "Researched overseas investment trends and 276 assigned companies"),
-      l("투자 테마의 정의 정리와 평가 근거 보완", "Refined theme definitions and the evidence behind their scoring"),
-      l("국내 도입에 적용되는 규제 검토", "Reviewed regulations that apply to adoption in Korea")
+      l("은행 데스크 리서치를 바탕으로 클라이언트 킥오프 인터뷰 질문지 작성", "Wrote the client kickoff interview questionnaire based on desk research on the bank"),
+      l("은행 전 부서의 업무를 분석해 과제 아이디어 제안", "Analyzed the work of every bank department and proposed project ideas"),
+      l("은행의 보유 AI 역량 분석, 팀의 후보 기업 기술 중복 검토에 활용", "Analyzed the bank's in-house AI capabilities, which the team used to check candidates for overlap"),
+      l("해외 투자기관의 최근 3년 투자 내역, 해외 기업 276곳, 국내 금융권 사례 75건 조사", "Researched three years of overseas investors' deals, 276 overseas companies, and 75 Korean financial-sector cases"),
+      l("AI·핀테크 보고서 분석, 테마 분류 교차검토용 AI 프롬프트를 제작해 팀에 공유", "Analyzed AI and fintech reports, and shared an AI prompt I wrote to cross-check the theme taxonomy"),
+      l("팀 공통 조사 프롬프트와 규제·도입 가능성 중심의 우선순위 기준 제안", "Proposed a shared research prompt, and priority criteria built around regulation and feasibility"),
+      l("담당 투자 테마 10개의 평가 근거 조사 및 정의 보완", "Researched scoring evidence and sharpened definitions for 10 investment themes"),
+      l("롱리스트·숏리스트 선별 기준과 협력 평가 항목 공동 설계", "Co-designed the longlist and shortlist filters and the partnership scoring criteria"),
+      l("문서·업무 AI 분야의 국내 기업 발굴, 숏리스트 19곳 상세 조사", "Sourced Korean companies in document and workflow AI, and researched 19 shortlisted ones in depth"),
+      l("후보 기업 5곳의 컨택 메일 작성, 팀원 결과물 교차검토", "Wrote outreach emails to five candidates and cross-reviewed teammates' work"),
+      l("기업 인터뷰 참여, 담당 기업의 사전 질문지와 검증 가설 작성", "Joined company interviews, and wrote the questionnaire and hypotheses for the company I led"),
+      l("최종 보고서의 은행 조직 현황·역량 파트 담당", "Own the organization and capability sections of the final report")
     ],
     tools: ["Excel", "Google Sheets"],
-    summary: l(
-      "기업을 먼저 모아 맞추는 대신, 은행의 조직과 업무를 이해하고 필요를 정리한 뒤 기술과 기업을 찾는 순서로 진행했습니다. 해외 사례는 국내 규제를 함께 검토해 적용 가능성을 따졌습니다. 진행 중인 과제이므로 테마, 후보 기업, 은행 내부 정보는 공개하지 않습니다.",
-      "Instead of collecting companies first, we studied the bank's organization and work, framed its needs, and only then looked for technologies and companies. Overseas cases were checked against Korean regulation. The project is ongoing, so themes, candidate companies, and internal information are not published."
-    )
+    caseStudy: [
+      {
+        title: CONTEXT,
+        body: [
+          l(
+            "AI와 디지털자산 분야에서 NH농협은행과 협력할 수 있는 스타트업을 발굴하는 산학협력 과제입니다. 은행의 조직과 업무를 분석한 뒤, 필요한 기술과 기업을 조사했습니다.",
+            "An industry partnership to find startups in AI and digital assets that could work with NH NongHyup Bank. We analyzed the bank's organization and work, then researched the technologies and companies it needed."
+          )
+        ]
+      },
+      {
+        title: RESEARCH,
+        body: [
+          l(
+            "국내외의 최근 투자·협력 사례와 산업 보고서, 관련 규제를 조사했습니다. 은행의 투자 사례와 실제 업무 도입 사례는 따로 분류했습니다.",
+            "We reviewed recent investment and partnership cases in Korea and abroad, industry reports, and regulation. We classified banks' investments separately from cases of actual use in their operations."
+          ),
+          l(
+            "유사한 기술은 모델과 도구, 적용 업무, 실행 권한을 기준으로 비교했습니다. 해외 사례는 국내 규제를 검토해 적용 가능성을 판단했습니다.",
+            "We compared similar technologies by model and tool, target task, and permission to act. For overseas cases, we reviewed Korean regulation to judge whether they could apply."
+          )
+        ]
+      },
+      {
+        title: STRATEGY,
+        body: [
+          l(
+            "투자 동향을 바탕으로 테마를 선정하고, 국내 도입 가능성 등을 검토해 탐색 영역을 좁혔습니다. 숏리스트 평가 기준은 항목이 겹치지 않는 5점 척도로 설계하고, 가상의 기업에 적용해 보완점을 확인했습니다.",
+            "We selected themes from investment trends and narrowed the search areas by reviewing factors such as feasibility in Korea. I designed non-overlapping five-point shortlist criteria and tested them on imaginary companies to find what to improve."
+          )
+        ],
+        flow: [
+          step("투자 동향", "Investment trends", "국내외 사례 수집", "Cases in Korea and abroad"),
+          step("테마", "Themes", "정의와 평가", "Definition and scoring"),
+          step("롱리스트", "Longlist", "후보 기업 발굴", "Finding candidates"),
+          step("숏리스트", "Shortlist", "144곳", "144 companies"),
+          step("핵심 후보", "Key companies", "29곳", "29 companies")
+        ]
+      },
+      {
+        title: OUTCOME,
+        body: [
+          l(
+            "팀에서 숏리스트 144곳과 핵심 후보 29곳을 선정했고, 현재 최종 제안을 준비하고 있습니다. 진행 중인 과제이므로 은행의 니즈와 평가 결과, 기업별 비공개 정보는 제외했습니다.",
+            "The team selected a shortlist of 144 and 29 key companies, and is now preparing the final proposal. As the project is ongoing, the bank's needs, scoring results, and non-public company information are not included."
+          )
+        ]
+      },
+      {
+        title: REFLECTION,
+        body: [
+          l(
+            "[유망한 기술인지와 이 조직에 필요한 기술인지는 따로 증명해야 한다]",
+            "[A promising technology and one this organization needs must be proven separately]"
+          ),
+          l(
+            "투자가 몰린다는 사실만으로는 클라이언트에게 기술을 제안하기 어려웠습니다. 클라이언트가 보유한 AI로 필요한 업무를 처리할 수 있는지도 확인해야 했습니다. 그래서 기술별로 실행 가능한 업무와 범위를 비교해, 기존 역량과 중복되는지 보완하는지 판단했습니다. 설득력 있는 제안을 하려면 시장에서 유망하다는 근거와 조직의 업무에 맞는다는 근거가 각각 필요하다는 점을 배웠습니다.",
+            "The fact that a technology attracted investment was not enough to propose it to the client. We also had to check whether the client's existing AI could handle the work needed. So I compared which tasks each technology could carry out and how far, and judged whether it overlapped with or complemented existing capabilities. I learned that a convincing proposal needs separate evidence that a technology is promising in the market and that it fits the organization's work."
+          )
+        ]
+      }
+    ]
   },
   "retail-ai-ma-valueup": {
     title: l("AI 리테일 자동화 스타트업 M&A 밸류업 전략", "M&A Value-up Strategy for an AI Retail Automation Startup"),
     type: l("산학협력 · M&A", "Industry partnership · M&A"),
     oneLiner: l("경쟁·거래 사례를 분석해 밸류업과 인수 전략을 검토", "Analyzing competitors and deals to shape value-up and acquisition options"),
-    role: l("경쟁·거래 사례 조사, 밸류업 시나리오 정리", "Competitor and deal research, value-up scenarios"),
+    role: l("경쟁·거래 사례 조사, 실사 준비, 밸류업 시나리오 작성", "Competitor and deal research, due diligence preparation, value-up scenario"),
     team: l("7인 팀 · 진행 중", "7 members · In progress"),
     contributions: [
-      l("경쟁사와 투자·인수 사례 조사", "Researched competitors, investments, and acquisitions"),
-      l("잠재 인수자 조사 방향 제안", "Proposed how to search for potential acquirers"),
-      l("밸류업 시나리오 정리", "Structured value-up scenarios"),
-      l("상장 비교기업 검토와 발표 구조 정리", "Reviewed listed peers and organized the presentation")
+      l("경쟁사와 투자·인수·PoC 사례 조사, 팀 브리핑", "Researched competitors and investment, acquisition, and PoC cases, and briefed the team"),
+      l("재무적·전략적 투자자를 구분한 접근과 인수자를 먼저 정한 뒤 M&A 전략을 짜는 방식 제안", "Proposed separating financial and strategic investors, and deciding on the acquirer before planning the M&A strategy"),
+      l("현재 서비스 시장과 확장 가능한 시장을 구분해 시장 범위 점검", "Checked market scope by separating the current service market from possible expansion markets"),
+      l("경쟁사 비교와 기술 자료 원문 검토로 실사 질문 준비", "Prepared due diligence questions from competitor comparisons and primary technical documents"),
+      l("실사의 정성 평가 항목에 지표가 필요하다고 제안", "Suggested adding measures for qualitative due diligence items"),
+      l("상장 비교기업 선정 기준 제안과 수치 검증", "Proposed criteria for listed peers and verified their figures"),
+      l("담당 밸류업 시나리오 작성, DCF 가정 정리", "Wrote my assigned value-up scenario and organized its DCF assumptions"),
+      l("기업 소개·산업 분석 장표 제작, 프로젝트 마일스톤 수립", "Built the company overview and industry analysis slides, and set project milestones")
     ],
-    summary: l(
-      "경쟁사의 기능을 나열하는 대신 투자, 인수, 실증, 협력 이력으로 사업 단계와 자본의 흐름을 읽자고 제안했습니다. 산학협력 과제이므로 회사명, 재무 정보, 실사 내용, 전략의 결론은 공개하지 않습니다.",
-      "Rather than listing competitor features, I proposed reading each business through its investments, acquisitions, pilots, and partnerships. As an industry partnership, the company name, financials, due diligence, and conclusions are not published."
-    )
+    caseStudy: [
+      {
+        title: CONTEXT,
+        body: [
+          l(
+            "AI 리테일 자동화 스타트업의 가치를 높여 M&A로 연결할 방법을 설계하는 산학협력 과제입니다. 회사의 성장 방향과 예상 인수자, 인수 이유를 함께 설계했습니다.",
+            "An industry partnership to design how an AI retail automation startup could raise its value and reach an M&A. We designed the company's growth direction together with its likely acquirers and their reasons to buy."
+          ),
+          l(
+            "산학협력 과제이므로 회사명, 재무 정보, 실사 내용, 전략의 결론은 공개하지 않습니다.",
+            "As an industry partnership, the company name, financials, due diligence, and conclusions are not published."
+          )
+        ]
+      },
+      {
+        title: RESEARCH,
+        body: [
+          l(
+            "시장을 분석하고 경쟁사의 투자·실증·상용화·제휴 이력을 비교했습니다. 비교 결과를 바탕으로 실사 질문 목록을 제작했습니다.",
+            "I analyzed the market and compared competitors' investments, pilots, commercialization, and partnerships. Based on the comparison, I made a list of due diligence questions."
+          )
+        ]
+      },
+      {
+        title: STRATEGY,
+        body: [
+          l(
+            "인수 후보를 유형별로 나누고, 유형마다 인수로 얻는 이점을 정리해 전략을 세웠습니다. 제가 맡은 시나리오는 적용 사례 하나에 집중했고, 확인된 내용과 가정을 구분해 작성했습니다.",
+            "We grouped potential acquirers by type and built the strategy on what each type would gain from an acquisition. My scenario focused on one use case and marked confirmed facts apart from assumptions."
+          )
+        ]
+      },
+      {
+        title: REFLECTION,
+        body: [
+          l(
+            "[Exit 전략은 회사를 이해하는 데서 시작한다]",
+            "[An exit strategy starts with understanding the company]"
+          ),
+          l(
+            "인수 후보를 많이 찾았지만, 이 회사를 인수해야 할 이유는 설명하기 어려웠습니다. 회사가 무슨 문제를 풀려고 시작했고 그동안 뭘 쌓았는지 다시 살펴본 뒤에야, 어느 방향으로 키우고 누구를 만나야 할지 정리할 수 있었습니다.",
+            "We found many potential acquirers, but it was hard to explain why they should acquire this company. Only after looking again at what problem it set out to solve and what it had built since could we work out where to grow it and whom to approach."
+          ),
+          l(
+            "[기업가치는 보는 기준에 따라 달라진다]",
+            "[A company's value depends on what you measure it by]"
+          ),
+          l(
+            "계약한 고객 수로 보면 커 보이던 회사가 실제 사용하는 고객 수로 보면 달랐습니다. 어느 시장에 진출하고 누가 인수한다고 가정하는지에 따라서도 예상 가치가 바뀌었습니다. 이후에는 수치의 산정 기준과 가정을 먼저 확인했습니다.",
+            "A company that looked large by the number of signed customers looked different by the number actually using it. The expected value also changed with the market we assumed it would enter and who would acquire it. After that, I checked how a figure was calculated and what it assumed before using it."
+          ),
+          l(
+            "[함께 일하려면 기준 자료부터 맞춰야 한다]",
+            "[Working together starts with agreeing on the reference material]"
+          ),
+          l(
+            "같은 항목인데 숫자가 서로 맞지 않아 확인해 보니, 팀원이 공유한 문서와 제가 작업하던 문서의 버전이 달랐습니다. 그 뒤로는 숫자를 따지기 전에 어느 문서를 기준으로 하는지부터 맞췄습니다. 폐업과 청산처럼 비슷해 보이는 용어도 팀에서 뜻을 정리하고 썼습니다. 각자 조사한 내용을 하나의 전략으로 합치려면 같은 자료와 용어를 써야 한다는 점을 배웠습니다.",
+            "When figures for the same item did not match, I found that the document a teammate had shared and the one I was working from were different versions. From then on we agreed on the reference document before debating numbers. We also settled the meanings of similar-looking terms, such as business closure and liquidation. I learned that combining separate research into one strategy requires the same documents and terms."
+          )
+        ]
+      }
+    ]
   }
 };
