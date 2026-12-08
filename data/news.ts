@@ -8,7 +8,7 @@ export type NewsItem = {
 
 export const newsItems: NewsItem[] = [
   {
-    date: "2026.07",
+    date: "2026.05",
     textKr: "이화여자대학교 컴퓨터공학과 HCI LAB에 학부연구생으로 합류했습니다(지도교수: 오유란 교수님).",
     textEn: "Joined HCI LAB at Ewha Womans University as an Undergraduate Researcher(Advisor: Prof. Uran Oh).",
     linkUrl: "https://hcil-ewha.github.io/homepage/",

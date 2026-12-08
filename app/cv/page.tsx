@@ -30,7 +30,7 @@ const education: Entry[] = [
 
 const research: Entry[] = [
   {
-    date: "2026.07 – Present",
+    date: "2026.05 – Present",
     titleKo: "이화여자대학교 컴퓨터공학과 HCI LAB 학부연구생",
     linesKo: ["지도교수: 오유란 교수님", "배우의 창의적인 캐릭터 해석을 돕는 알고리즘 시스템을 개발하고 있습니다."],
     title: "Undergraduate Researcher, HCI LAB, Department of Computer Science and Engineering, Ewha Womans University",
