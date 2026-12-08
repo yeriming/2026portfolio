@@ -90,7 +90,7 @@ export const projects: Project[] = [
     galleryImages: ["/images/srped_fig1.jpg", "/images/mri_fig1.png"],
     slug: "samsung-hospital",
     title: "Pediatric Care Experience Research: Social Robot Interaction & MRI Preparation",
-    period: "2025.10 – Present",
+    period: "2025.10 – 2026.08",
     tags: ["Research", "UX Design", "AI", "Social Robot"],
     summary:
       "Two studies on children's experiences in hospital: a comparison of rule-based and LLM-based social robot interaction, and a COM-B scoping review of non-sedation MRI preparation interventions.",

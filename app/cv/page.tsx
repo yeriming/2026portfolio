@@ -40,7 +40,7 @@ const research: Entry[] = [
     ]
   },
   {
-    date: "2025.10 – 2026.06",
+    date: "2025.10 – 2026.08",
     titleKo: "삼성서울병원 소아응급의학과 연구원",
     linesKo: ["지도교수: 손명희 교수님", "소아-소셜로봇 상호작용에서 의료 참여를 높이기 위한 LLM 기반 연구를 수행했습니다."],
     title: "Research Associate, Department of Pediatric Emergency Medicine, Samsung Medical Center",
