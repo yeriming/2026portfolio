@@ -87,12 +87,13 @@ export const projects: Project[] = [
     showInGallery: true,
     galleryOrder: 3,
     thumbnail: "/images/srped_fig1.jpg",
-    galleryImages: ["/images/srped_fig1.jpg"],
+    galleryImages: ["/images/srped_fig1.jpg", "/images/mri_fig1.png"],
     slug: "samsung-hospital",
-    title: "Research on Pediatric Social Robot Interaction: Rule-Based vs. LLM-Based Systems",
+    title: "Pediatric Care Experience Research: Social Robot Interaction & MRI Preparation",
     period: "2025.10 – Present",
     tags: ["Research", "UX Design", "AI", "Social Robot"],
-    summary: "The Impact of Conversational Approaches in Pediatric Robot-Mediated Interventions on Children's Responses in Hospital Settings: A Comparative Study of Rule-Based vs. LLM-Based Systems",
+    summary:
+      "Two studies on children's experiences in hospital: a comparison of rule-based and LLM-based social robot interaction, and a COM-B scoping review of non-sedation MRI preparation interventions.",
     description: {
       background:
         "Pediatric patients in hospital settings often experience significant psychological distress, and social robots have emerged as a promising tool for emotional support and intervention. However, most existing studies examine robot-mediated interactions at the group level, with limited attention to how individual child characteristics shape responses. This gap highlights the need for studies that incorporate standardized psychometric measures to better understand variability in pediatric robot interaction.",
@@ -194,29 +195,6 @@ export const projects: Project[] = [
       result:
         "Compared to baseline role prompting, the framework condition showed stronger cross-turn consistency, better context-sensitive goal shifts, and more authentic-seeming internal tension in responses. The work establishes a transferable prompt framework for AI character design and is positioned for conference submission and follow-up validation studies."
     },
-  },
-  {
-    projectType: "hospital",
-    showInGallery: false,
-    galleryOrder: 7,
-    thumbnail: "/images/mri_fig1.png",
-    galleryImages: ["/images/mri_fig1.png"],
-    slug: "mri-comb-scoping-review",
-    title: "Research on Non-Sedation MRI Preparation Interventions for Children",
-    period: "2026.03 – Present",
-    tags: ["Research", "Healthcare"],
-    summary:
-      "A theory-driven scoping review mapping paediatric non-sedation MRI preparation interventions through the COM-B behaviour model.",
-    description: {
-      background:
-        "MRI requires children to remain still in a loud, enclosed environment, which can be frightening and often leads to sedation with additional medical risk. While many preparation programmes aim to reduce sedation needs, they have usually been developed without a shared theoretical lens, making it difficult to explain heterogeneous outcomes.",
-      role:
-        "Prior reviews of paediatric MRI preparation interventions reported outcomes in inconsistent ways, making it difficult to identify what specific features of an intervention actually drive success. I conducted a cross-disciplinary search — spanning frameworks from health literacy, participatory pathways, and behavioural science — to find an analytical lens that could systematically explain which intervention characteristics matter and why. I identified the COM-B model as best suited for this purpose and led the scoping review using it as the organising framework, in preparation for submission to Pediatric Radiology.",
-      process:
-        "Following PRISMA-ScR guidelines, eligible studies were systematically identified across multiple databases and screened for inclusion. Each included intervention was mapped onto the six sub-components of the COM-B model, with recurring design patterns and measurement gaps inductively extracted across studies rather than scored at the individual study level.",
-      result:
-        "The synthesis showed that most interventions emphasize procedural understanding, while physical stillness training, social support design, and automatic fear reduction remain consistently undertargeted. The resulting COM-B map provides a theory-based agenda for designing more comprehensive paediatric MRI preparation programmes and defining priority outcomes for future studies."
-    }
   },
   {
     projectType: "personal",
@@ -419,28 +397,27 @@ export const projects: Project[] = [
     projectType: "coursework",
     showInGallery: false,
     galleryOrder: 12,
-    projectsThumbnail: "/images/abit-grid.png",
-    galleryThumbnail: "/images/abit-grid.png",
+    projectsThumbnail: "/images/abit-thumb.jpg",
+    galleryThumbnail: "/images/abit-thumb.jpg",
     galleryImages: [
-      "/images/abit/abit-07-home.jpg",
-      "/images/abit/abit-01-process.png",
-      "/images/abit/abit-02-scenario.png",
-      "/images/abit/abit-03-keyring.png",
-      "/images/abit/abit-04-map.jpg",
-      "/images/abit/abit-05-select.jpg",
-      "/images/abit/abit-06-editor.jpg"
+      "/images/abit/deck-01.jpg",
+      "/images/abit/deck-02.jpg",
+      "/images/abit/deck-03.jpg",
+      "/images/abit/deck-04.jpg",
+      "/images/abit/deck-05.jpg",
+      "/images/abit/deck-06.jpg"
     ],
     slug: "abit",
-    title: "abit: 취향이 담긴 일상 블로그 글쓰기를 위한 키링과 앱 인터페이스",
+    title: "abit: 맥락 기반 블로그 소재 제공 서비스",
     period: "2026.09 – 2026.12",
     tags: ["Research", "UX Design", "AI"],
     summary:
-      "블로그를 더 쉽게 작성하고 싶은 사람들을 위해, 일상의 순간을 음성으로 모으고 위치·장소를 종합해 블로그 소재로 만들어 주는 피지컬 AI 키링과 앱을 설계했습니다.",
+      "스쳐 지나간 일상을 블로그 소재로 만들어 주는 AI 키링과 앱입니다.",
     description: {
       background:
         "일상 경험을 블로그 글로 옮기려면 사진을 다시 찾고, 당시 상황을 되짚고, 글 주제에 맞는 자료를 골라야 합니다. 최근 글쓰기를 미룬 20대 여성 30명을 설문한 결과 29명이 사진을 찍었지만 14명은 자료를 고르고 정리하는 번거로움 때문에 글쓰기를 멈췄습니다. 인터뷰에서는 사진만으로는 당시를 떠올리기 어려워 메신저, SNS, 지도를 다시 뒤진다는 점을 확인했습니다.",
       role:
-        "혼자 진행한 학사 졸업 프로젝트로, 문헌·서비스 조사, 설문과 FGI, 디자인 목표 도출, 키링과 앱 설계, 프로토타입 제작, 사용성 평가와 Amplitude 분석까지 전 과정을 맡았습니다.",
+        "혼자 진행한 학사 졸업 프로젝트로, 문헌·서비스 조사, 설문과 FGI, 디자인 목표 도출, 키링과 앱 디자인, 프로토타입 제작, 사용성 평가와 Amplitude 분석까지 전 과정을 맡았습니다.",
       process:
         "설문 30명과 FGI 6명의 조사에서 세 가지 디자인 목표를 도출했습니다. 기억할 시점을 직접 표시하게 하고, 자료를 경험 단위로 찾게 하고, 글의 주제와 구성은 작성자가 정하게 합니다. 키링은 시점 표시와 짧은 음성 기록을 맡고, 앱은 시간과 장소를 기준으로 사진, 음성, 메모를 소재로 묶어 보여 주며 작성자가 고르고 배열해 직접 쓰게 합니다. 프로토타입에는 Amplitude를 연결해 소재 선택, 자료 삭제와 순서 변경, 글 입력, 등록 등 참가자의 조작을 이벤트로 수집했습니다.",
       result:
@@ -451,8 +428,8 @@ export const projects: Project[] = [
     projectType: "coursework",
     showInGallery: false,
     galleryOrder: 13,
-    projectsThumbnail: "/images/romanticeuro-grid.jpg",
-    galleryThumbnail: "/images/romanticeuro-grid.jpg",
+    projectsThumbnail: "/images/romanticeuro-thumb.jpg",
+    galleryThumbnail: "/images/romanticeuro-thumb.jpg",
     galleryImages: [
       "/images/romanticeuro/reels-01-swissview.jpg",
       "/images/romanticeuro/reels-02-relationship.jpg"
@@ -469,9 +446,9 @@ export const projects: Project[] = [
       role:
         "팀 프로젝트(5인)에서 전체 가설과 광고 기획 정리, 광고 소재 영상 전부 제작, 랜딩 페이지 계측 요구사항 정의와 집계 기준 정리를 맡았습니다. 계측 코드는 AI 도구를 활용해 구현했고, 무엇을 측정할지 정하고 결과를 검증하는 일은 직접 했습니다.",
       process:
-        "팀원들의 광고 분석, 홈페이지·경쟁사 분석, 시장 조사를 통합해 상품과 소재 A/B 주제를 정했습니다. 스위스뷰 소재의 성과가 저조하자 저는 여행지 키워드의 영향을, 팀원은 실험 설계의 문제를 제기했고, 두 의견을 종합해 기존 실험으로는 스위스뷰 자체의 매력도를 판단하기 어렵다는 결론을 냈습니다. 같은 데이터를 두고 팀원 분석과 집계 결과가 다를 때는 집계 범위를 광고 세트 기간으로 짚어 기준을 하나로 통일했습니다.",
+        "팀원들의 광고 분석, 홈페이지·경쟁사 분석, 시장 조사를 통합해 상품과 소재 A/B 주제를 정했습니다. 스위스뷰 소재의 성과가 저조하자 저는 여행지 키워드의 영향을, 팀원은 실험 디자인의 문제를 제기했고, 두 의견을 종합해 기존 실험으로는 스위스뷰 자체의 매력도를 판단하기 어렵다는 결론을 냈습니다. 같은 데이터를 두고 팀원 분석과 집계 결과가 다를 때는 집계 범위를 광고 세트 기간으로 짚어 기준을 하나로 통일했습니다.",
       result:
-        "1차 광고에서 상담 클릭당 비용(CPA)을 목표 대비 약 79% 낮춰 KPI를 달성했습니다(상담 클릭 기준, 표본이 작아 경향으로 해석). 소재 A/B에서는 스위스뷰 비강조 소재의 링크 CTR이 약 34% 높아 가설과 반대 결과가 나왔고, 회고에서 변수 분리가 안 된 소재 설계를 원인으로 정리했습니다. 이를 바탕으로 관계 강조 여부만 달라지는 2차 소재를 제작해 집행했고, 2차는 진행 중입니다."
+        "1차 광고에서 상담 클릭당 비용(CPA)을 목표 대비 약 79% 낮춰 KPI를 달성했습니다(상담 클릭 기준, 표본이 작아 경향으로 해석). 소재 A/B에서는 스위스뷰 비강조 소재의 링크 CTR이 약 34% 높아 가설과 반대 결과가 나왔고, 회고에서 변수 분리가 안 된 소재 디자인을 원인으로 정리했습니다. 이를 바탕으로 관계 강조 여부만 달라지는 2차 소재를 제작해 집행했고, 2차는 진행 중입니다."
     }
   },
   {
@@ -498,7 +475,7 @@ export const projects: Project[] = [
       background:
         "이화여대 전시 동아리 Color:ing 9기 전시 \"전심전력 청춘예찬\"(2024.08.03~04)의 개인작입니다. 같은 청춘을 보낸 관람객이 공통으로 공유하는 기억으로 학교 급식을 골라, 청춘을 관람객 각자의 경험과 연결했습니다.",
       role:
-        "개인작으로 기획, 카드 디자인, 3D 모델링, AR 구현, 체험 동선과 안내문 설계를 진행했습니다.",
+        "개인작으로 기획, 카드 디자인, 3D 모델링, AR 구현, 체험 동선과 안내문 디자인을 진행했습니다.",
       process:
         "급식 메뉴 12종을 감정 속성, 스탯, 계열을 가진 게임 카드로 해석하고, 카드 뒷면 QR로 메뉴별 3D 모델을 AR로 불러오게 했습니다. 체험 안내는 학교 가정통신문 형식으로 만들어 세계관을 유지하면서 카드 뽑기, QR 인식, 카메라 권한 허용 같은 5단계를 한 장에 전달했습니다.",
       result:
@@ -526,9 +503,9 @@ export const projects: Project[] = [
       background:
         "이화여대 전시 동아리 Color:ing 8기 전시 \"현실의 히어로\"의 개인작입니다. 국악의 아름다움이 우리의 일상을 아름답게 만들어 줄 수 있는 힘을 히어로에 비유해 체험으로 보여 주고자 했습니다.",
       role:
-        "작품 기획, 도술서 스토리텔링, Arduino 입력 설계, TouchDesigner 구현, 사운드 구성을 혼자 진행했습니다.",
+        "작품 기획, 도술서 스토리텔링, Arduino 입력 디자인, TouchDesigner 구현, 사운드 구성을 혼자 진행했습니다.",
       process:
-        "초음파, 모션, 온습도 센서를 차례로 실험한 뒤 관객이 쉽게 조작하고 결과를 바로 볼 수 있도록 3색 버튼과 터치 센서 입력으로 정리했습니다. 꽹과리, 장구, 북, 징을 4방위 신수와 천둥번개, 비, 구름, 바람에 대응시켜 관객이 도술서를 순서대로 읽으며 체험하게 했고, 관람 가이드가 이야기이면서 사용 설명서 역할을 하도록 설계했습니다.",
+        "초음파, 모션, 온습도 센서를 차례로 실험한 뒤 관객이 쉽게 조작하고 결과를 바로 볼 수 있도록 3색 버튼과 터치 센서 입력으로 정리했습니다. 꽹과리, 장구, 북, 징을 4방위 신수와 천둥번개, 비, 구름, 바람에 대응시켜 관객이 도술서를 순서대로 읽으며 체험하게 했고, 관람 가이드가 이야기이면서 사용 설명서 역할을 하도록 디자인했습니다.",
       result:
         "관객이 \"국악이 이토록 매력 있는 음악인지 처음 알았다\"고 말했고, 국악의 아름다움이 관객에게 닿았다고 느꼈습니다."
     }
@@ -561,5 +538,27 @@ export const projects: Project[] = [
       result:
         "관람객들이 전시 공간, 게임, 굿즈가 하나로 연결되어 스토리를 더 잘 느낄 수 있었고, 모두가 아는 1호선 밈이 재미있게 녹아 있다고 말했습니다."
     }
+  },
+  {
+    projectType: "coursework",
+    showInGallery: false,
+    projectsThumbnail: "/images/nh-dealsourcing-thumb.jpg",
+    slug: "nh-open-innovation",
+    title: "NH농협은행 AI·디지털자산 오픈이노베이션 딜소싱",
+    period: "2026.09 – Present",
+    tags: ["Business", "Research"],
+    summary: "NH농협은행과 연계해 AI·디지털자산 분야의 협력 기회를 조사하는 수업 프로젝트입니다.",
+    description: { background: "", role: "", process: "", result: "" }
+  },
+  {
+    projectType: "coursework",
+    showInGallery: false,
+    projectsThumbnail: "/images/ma-valueup-thumb.jpg",
+    slug: "retail-ai-ma-valueup",
+    title: "AI 리테일 자동화 스타트업 M&A 밸류업 전략",
+    period: "2026.10 – Present",
+    tags: ["Business", "Research"],
+    summary: "AI 리테일 자동화 스타트업의 밸류업과 M&A 전략을 다루는 수업 프로젝트입니다.",
+    description: { background: "", role: "", process: "", result: "" }
   }
 ];

@@ -1,41 +1,32 @@
 import type { Project } from "@/data/projects";
-import { overviews } from "@/data/overview";
+import { projectText } from "@/data/text";
+import { T, type L } from "@/lib/i18n";
 
 type Row = { label: string; value: React.ReactNode };
 
-export default function ProjectOverview({ project }: { project: Project }) {
-  const overview = overviews[project.slug];
-  if (!overview) return null;
+const list = (items: L[]) => (
+  <ul className="space-y-1">
+    {items.map((item) => (
+      <li key={item.en}>
+        <T v={item} />
+      </li>
+    ))}
+  </ul>
+);
 
-  const rows: Row[] = [];
-  rows.push({ label: "Project Type", value: overview.type ?? project.tags.join(" · ") });
-  if (overview.team) rows.push({ label: "Team", value: overview.team });
-  if (overview.role) rows.push({ label: "My Role", value: overview.role });
-  if (overview.contributions?.length) {
-    rows.push({
-      label: "Key Contributions",
-      value: (
-        <ul className="space-y-1">
-          {overview.contributions.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      )
-    });
-  }
-  if (overview.tools?.length) rows.push({ label: "Tools", value: overview.tools.join(" · ") });
-  if (overview.outcomes?.length) {
-    rows.push({
-      label: "Outcomes",
-      value: (
-        <ul className="space-y-1">
-          {overview.outcomes.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      )
-    });
-  }
+export default function ProjectOverview({ project }: { project: Project }) {
+  const text = projectText[project.slug];
+  if (!text) return null;
+
+  const rows: Row[] = [
+    { label: "Period", value: project.period },
+    { label: "Project Type", value: <T v={text.type} /> }
+  ];
+  if (text.team) rows.push({ label: "Team", value: <T v={text.team} /> });
+  rows.push({ label: "My Role", value: <T v={text.role} /> });
+  if (text.contributions) rows.push({ label: "Key Contributions", value: list(text.contributions) });
+  if (text.tools) rows.push({ label: "Tools", value: text.tools.join(" · ") });
+  if (text.outcomes) rows.push({ label: "Outcomes", value: list(text.outcomes) });
 
   return (
     <section className="mt-8 border-t border-border pt-6" aria-label="Project overview">

@@ -13,6 +13,7 @@
   --color-text-primary: #111111;
   --color-text-secondary: #111111;
   --color-border: #e5e5e5;
+  --color-muted: #6b6b6b;
 }
 
 * {
@@ -29,6 +30,8 @@ body {
   font-family: var(--font-body), sans-serif;
   line-height: 1.65;
   letter-spacing: -0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -110,6 +113,21 @@ a:hover {
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.015em;
+}
+
+.type-hero {
+  font-family: var(--font-accent), var(--font-accent-fallback), sans-serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.type-brand {
+  font-family: var(--font-accent), var(--font-accent-fallback), sans-serif;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 500;
+  line-height: 1.35;
 }
 
 .type-section-title {
@@ -270,4 +288,10 @@ a:hover {
     grid-template-columns: 170px minmax(0, 1fr);
     gap: 1.5rem;
   }
+}
+
+/* Both languages are in the markup; only the chosen one shows. */
+html[data-lang="ko"] [data-l="en"],
+html[data-lang="en"] [data-l="ko"] {
+  display: none;
 }

@@ -18,7 +18,7 @@ export const publications: Publication[] = [
     status: "Published",
     titleKo: "Le Petit Care: AI 기반 확장현실로 구현한 아동 맞춤형 ADHD 증상 관리 디자인",
     descriptionKo:
-      "ACM CHI 2025 Student Design Competition 파이널리스트로 선정되어 발표한 논문입니다. 아동 중심 치료 설계를 바탕으로 한 AI·XR 개입 콘셉트를 제안합니다.",
+      "ACM CHI 2025 Student Design Competition 파이널리스트로 선정되어 발표한 논문입니다. 아동 중심 치료 디자인을 바탕으로 한 AI·XR 개입 콘셉트를 제안합니다.",
     title:
       "Le Petit Care: A Child-Attuned Design for Personalized ADHD Symptom Management Through AI-powered Extended Reality",
     authors: [

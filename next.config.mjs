@@ -7,6 +7,7 @@ export default function nextConfig(phase) {
   return {
     async redirects() {
       return [
+        { source: "/projects/mri-comb-scoping-review", destination: "/projects/samsung-hospital", permanent: false },
         { source: "/archive", destination: "/work", permanent: false },
         { source: "/projects", destination: "/work", permanent: false },
         { source: "/news", destination: "/cv#news", permanent: false },

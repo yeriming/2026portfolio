@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import LangToggle from "./LangToggle";
 
 const navItems = [
   { href: "/", label: "Home" },
@@ -14,14 +15,14 @@ export default function Navigation() {
   return (
     <>
       <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur md:hidden">
-        <nav className="mx-auto flex w-full max-w-[1280px] items-center justify-between gap-3 px-4 py-4">
+        <nav className="mx-auto flex w-full max-w-[1280px] flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-3">
           <Link
             href="/"
             className="type-nav shrink-0 whitespace-nowrap rounded-full border border-text-primary/20 px-3 py-1 font-semibold text-text-primary"
           >
             Yerim Lee
           </Link>
-          <ul className="type-nav flex max-w-[70vw] items-center gap-1 overflow-x-auto text-text-secondary">
+          <ul className="type-nav flex order-last w-full items-center justify-between gap-1 text-text-secondary">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link
@@ -33,6 +34,7 @@ export default function Navigation() {
               </li>
             ))}
           </ul>
+          <LangToggle />
         </nav>
       </header>
 
@@ -56,6 +58,10 @@ export default function Navigation() {
             </li>
           ))}
         </ul>
+
+        <div className="mt-10 px-1">
+          <LangToggle />
+        </div>
       </aside>
     </>
   );

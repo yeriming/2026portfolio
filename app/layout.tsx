@@ -10,14 +10,21 @@ const accentFont = Raleway({
 });
 
 export const metadata: Metadata = {
-  title: "Yerim Lee Portfolio",
-  description: "Portfolio website for Yerim Lee."
+  title: "Yerim Lee | Service Planner & Designer",
+  description: "Designing for human possibilities. Portfolio of Yerim Lee, service planner and designer."
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ko">
+    <html lang="ko" data-lang="ko" suppressHydrationWarning>
       <head>
+        {/* Restore the saved language before first paint. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('lang')==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}"
+          }}
+        />
         <link
           rel="stylesheet"
           as="style"

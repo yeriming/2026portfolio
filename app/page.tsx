@@ -1,201 +1,126 @@
+import { T, l } from "@/lib/i18n";
 import Image from "next/image";
 import Link from "next/link";
-import WorkCard from "@/components/WorkCard";
-import { projects } from "@/data/projects";
-import { workMeta } from "@/data/work";
-
-const explore = [
-  {
-    word: "Immersion",
-    line: "Stepping into new worlds",
-    body: "새로운 세계에 몰입하고, 그 안에서 다른 나를 발견하는 경험.",
-    links: [
-      { label: "위험한 열차", slug: "train-of-danger" },
-      { label: "갠지갱! 힙갱도사 납시오", slug: "gaenjigaeng-hipgaeng-dosa" },
-      { label: "전심전력 청춘만찬", slug: "jeonsim-cheongchun-manchan" }
-    ]
-  },
-  {
-    word: "Connection",
-    line: "Building meaningful relationships",
-    body: "캐릭터와 AI, 허구의 존재와 맺은 관계가 현실의 감정에 닿는 순간.",
-    links: [
-      { label: "Samsung Medical Center — Social Robot", slug: "samsung-hospital" },
-      { label: "Le Petit Care", slug: "le-petit-care" }
-    ]
-  },
-  {
-    word: "Agency",
-    line: "Creating your own story",
-    body: "소비자에서 이야기를 직접 만드는 사람으로.",
-    links: [{ label: "Nworld", slug: "fictory" }]
-  }
-];
+import Capabilities from "@/components/Capabilities";
+import SelectedWork from "@/components/SelectedWork";
+import TrackLinks from "@/components/TrackLinks";
 
 const process = [
   {
     word: "Understand",
-    body: "사람들의 행동과 감정, 욕구를 이해합니다.",
+    body: l("사람들의 행동과 감정, 욕구를 이해합니다.", "Understand how people act, feel, and what they want."),
     skills: "User Research · Market Research · Data Analysis"
   },
   {
     word: "Imagine",
-    body: "발견한 인사이트를 새로운 콘텐츠와 서비스 경험으로 구체화합니다.",
-    skills: "Content Planning · Storytelling · Service Design"
+    body: l("발견한 인사이트를 새로운 서비스와 경험으로 구체화합니다.", "Shape insights into new services and experiences."),
+    skills: "Service Planning · Concept Development · Storytelling"
   },
   {
     word: "Create",
-    body: "디지털과 물리적 매체로 아이디어를 실제 경험으로 구현합니다.",
+    body: l("디지털과 물리적 매체를 활용해 아이디어를 실제 경험으로 만듭니다.", "Make ideas real in digital and physical media."),
     skills: "UX/UI · AI Interaction · Prototyping"
   },
   {
     word: "Refine",
-    body: "사용자의 반응과 데이터를 바탕으로 경험을 지속적으로 개선합니다.",
+    body: l("사용자의 반응과 데이터를 바탕으로 서비스와 경험을 고칩니다.", "Revise from what users do and what the data shows."),
     skills: "User Testing · Content Operations · Performance Analysis"
   }
 ];
 
 const ctaClass = "type-cta underline underline-offset-4 text-text-primary";
+const sectionClass = "content-zone mt-20 border-t border-border pt-14";
 
 export default function HomePage() {
-  const featured = projects
-    .filter((project) => workMeta[project.slug]?.featured)
-    .sort((a, b) => (workMeta[a.slug].featured ?? 0) - (workMeta[b.slug].featured ?? 0));
-
   return (
     <div className="page-shell">
-      <section className="content-zone content-grid-main gap-12 md:gap-14" aria-labelledby="hero">
-        <aside className="flex items-start justify-start p-1 md:p-2">
-          <div className="relative aspect-[3/4] w-56 sm:w-64 md:w-72">
-            <div className="absolute inset-0 overflow-hidden border border-border/60 bg-white">
-              <Image src="/images/profile.JPG" alt="Yerim Lee profile photo" fill className="object-cover" priority />
-            </div>
-          </div>
-        </aside>
+      <section className="content-zone grid gap-10 xl:grid-cols-[288px_minmax(0,1fr)] xl:gap-14" aria-labelledby="hero">
+        <div className="relative aspect-[3/4] w-32 self-start overflow-hidden border border-border/60 bg-white sm:w-56 xl:w-72">
+          <Image src="/images/profile.JPG" alt="이예림 프로필 사진" fill className="object-cover" priority />
+        </div>
 
-        <div className="flex flex-col justify-center md:pt-1">
-          <h1 id="hero" className="page-title type-page-title text-text-primary">
-            Hi, I am Yerim.
-            <br />
-            I design ways to step into the <span className="bg-primary px-1 text-black">worlds you love</span>.
+        <div className="flex flex-col justify-center">
+          <p className="type-section-title text-text-primary">Hi, I am Yerim.</p>
+          <h1 id="hero" className="type-hero mt-2 text-text-primary">
+            Service Planner &amp; Designer
           </h1>
-          <div className="type-body mt-6 max-w-3xl space-y-6 text-text-primary">
-            <p>
-              사람들이 무엇에 마음을 빼앗기고, 어떻게 자신만의 이야기를 만들어가는지 탐구합니다. 인간에 대한 이해를
-              바탕으로 콘텐츠와 기술의 경계를 넘나들며 새로운 경험을 설계합니다.
-            </p>
-            <p>
-              I&apos;m curious about what captivates people and how they make stories their own. Grounded in an
-              understanding of human experience, I design across the boundaries of content and technology.
-            </p>
-          </div>
-          <p className="type-timeline-date mt-6 text-text-primary">
-            AI Experience · Content &amp; Service Planning · Human–AI Interaction
+          <p className="type-brand mt-3 text-text-primary">
+            Designing for <span className="whitespace-nowrap bg-primary px-1 text-black">human possibilities</span>.
           </p>
-          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
-            <Link href="/work" className={ctaClass}>
-              View Selected Work →
-            </Link>
-            <Link href="/about" className={ctaClass}>
-              About Me →
-            </Link>
+          <p className="type-body mt-8 text-text-primary">
+            <T
+              v={l(
+                "인간에 대한 호기심에서 출발하는 서비스 기획자입니다. 사람들의 감정과 행동을 탐구하고, 사용자 인사이트를 바탕으로 기술과 디자인, 비즈니스를 연결해 새로운 경험을 디자인합니다.",
+                "I'm a service planner and designer driven by curiosity about people. I bring together research, design, technology, and business to create meaningful services and experiences."
+              )}
+            />
+          </p>
+          <div className="mt-6">
+            <TrackLinks />
           </div>
         </div>
       </section>
 
       <section className="mt-20 border-t border-border pt-14" aria-labelledby="selected-work">
-        <h2 id="selected-work" className="type-section-title text-text-primary">
+        <h2 id="selected-work" className="type-section-title scroll-mt-28 text-text-primary">
           Selected Work
         </h2>
-        <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-12 md:grid-cols-2">
-          {featured.map((project) => (
-            <WorkCard key={project.slug} project={project} meta={workMeta[project.slug]} size="large" />
-          ))}
-        </div>
+        <SelectedWork />
         <p className="mt-10">
           <Link href="/work" className={ctaClass}>
-            View all work →
+            View all work
           </Link>
         </p>
       </section>
 
-      <section className="content-zone mt-20 border-t border-border pt-14" aria-labelledby="explore">
-        <h2 id="explore" className="type-section-title text-text-primary">
-          What I Explore
+      <section className={sectionClass} aria-labelledby="capabilities">
+        <h2 id="capabilities" className="type-section-title text-text-primary">
+          Core Capabilities — Human × Design × Business
         </h2>
-        <div className="mt-6 space-y-10">
-          {explore.map((item) => (
-            <div key={item.word} className="grid gap-2 md:grid-cols-[220px_1fr] md:gap-10">
-              <div>
-                <p className="type-page-title text-text-primary">{item.word}</p>
-                <p className="type-meta text-text-primary">{item.line}</p>
-              </div>
-              <div>
-                <p className="type-body text-text-primary">{item.body}</p>
-                <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
-                  {item.links.map((link) => (
-                    <li key={link.slug}>
-                      <Link
-                        href={`/projects/${link.slug}`}
-                        className="type-meta text-text-primary underline underline-offset-4"
-                      >
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          ))}
-        </div>
+        <Capabilities />
       </section>
 
-      <section className="content-zone mt-20 border-t border-border pt-14" aria-labelledby="how-i-work">
+      <section className={sectionClass} aria-labelledby="how-i-work">
         <h2 id="how-i-work" className="type-section-title text-text-primary">
           How I Work
         </h2>
-        <ol className="mt-6 space-y-8">
+        <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {process.map((step, index) => (
-            <li key={step.word} className="grid gap-1 md:grid-cols-[220px_1fr] md:gap-10">
+            <li key={step.word} className="border-t border-text-primary pt-3">
               <p className="type-section-title text-text-primary">
-                <span className="mr-3 type-meta">{String(index + 1).padStart(2, "0")}</span>
+                <span className="mr-2 text-muted">{String(index + 1).padStart(2, "0")}</span>
                 {step.word}
               </p>
-              <div>
-                <p className="type-body text-text-primary">{step.body}</p>
-                <p className="type-meta mt-1 text-text-primary">{step.skills}</p>
-              </div>
+              <p className="type-card-summary mt-2 text-text-primary">
+                <T v={step.body} />
+              </p>
+              <p className="type-card-summary mt-2 text-muted">{step.skills}</p>
             </li>
           ))}
         </ol>
       </section>
 
-      <section className="content-zone mt-20 border-t border-border pt-14" aria-labelledby="more-about-me">
-        <h2 id="more-about-me" className="type-section-title text-text-primary">
-          A Little More About Me
+      <section className={sectionClass} aria-labelledby="about-preview">
+        <h2 id="about-preview" className="type-page-title text-text-primary">
+          Curious about people. Driven to create.
         </h2>
-        <p className="type-page-title mt-4 text-text-primary" style={{ wordBreak: "keep-all" }}>
-          콘텐츠를 사랑하는 사람에서,
-          <br />
-          누군가가 사랑할 세계를 만드는 사람으로.
+        <p className="type-body mt-4 text-text-primary">
+          <T v={l("인간에 대한 호기심에서 시작해 새로운 경험을 만들어갑니다.", "It starts with curiosity about people and becomes new experiences.")} />
         </p>
-        <p className="type-body mt-4 max-w-3xl text-text-primary">
-          어린 시절 로블록스에서 매번 다른 삶을 살아 보던 아이는, 지금 누군가가 새로운 세계에 들어갈 수 있는 길을
-          설계합니다.
-        </p>
-        <p className="type-meta mt-4 text-text-primary">
-          Ewha Womans University · Samsung Medical Center · ACM CHI 2025 Student Design Competition Finalist
+        <p className="type-card-summary mt-3 text-muted">
+          Ewha Womans University · Samsung Medical Center Research Intern · ACM CHI 2025 Student Design Competition
+          Finalist
         </p>
         <p className="mt-4">
           <Link href="/about" className={ctaClass}>
-            About →
+            About
           </Link>
         </p>
       </section>
 
-      <section className="content-zone mt-20 border-t border-border pt-14" aria-labelledby="contact">
+      <section className={sectionClass} aria-labelledby="contact">
         <h2 id="contact" className="page-title type-page-title text-text-primary">
-          Let&apos;s make something worth getting lost in.
+          Let&apos;s explore what&apos;s possible.
         </h2>
         <ul className="type-body mt-6 space-y-2 text-text-primary">
           <li>
@@ -204,22 +129,12 @@ export default function HomePage() {
             </a>
           </li>
           <li>
-            <a
-              href="https://www.linkedin.com/in/yayrim/"
-              target="_blank"
-              rel="noreferrer"
-              className="underline underline-offset-4"
-            >
+            <a href="https://www.linkedin.com/in/yayrim/" target="_blank" rel="noreferrer" className="underline underline-offset-4">
               linkedin.com/in/yayrim
             </a>
           </li>
           <li>
-            <a
-              href="https://github.com/yeriming"
-              target="_blank"
-              rel="noreferrer"
-              className="underline underline-offset-4"
-            >
+            <a href="https://github.com/yeriming" target="_blank" rel="noreferrer" className="underline underline-offset-4">
               github.com/yeriming
             </a>
           </li>

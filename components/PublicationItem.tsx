@@ -1,3 +1,4 @@
+import { T, l } from "@/lib/i18n";
 import type { Publication } from "@/data/publications";
 
 type PublicationItemProps = {
@@ -10,17 +11,16 @@ export default function PublicationItem({ publication }: PublicationItemProps) {
 
   return (
     <article className="py-2">
+      {/* The official English title always shows; Korean mode adds the translation and note. */}
+      <h3 className="type-body font-semibold text-text-primary">{publication.title}</h3>
       {publication.titleKo ? (
-        <>
-          <h3 className="type-body font-semibold text-text-primary">{publication.titleKo}</h3>
-          {publication.descriptionKo ? (
-            <p className="type-body mt-1 text-text-primary">{publication.descriptionKo}</p>
-          ) : null}
-          <p className="type-body mt-3 text-[#6b6b6b]">{publication.title}</p>
-        </>
-      ) : (
-        <h3 className="type-body text-text-primary">{publication.title}</h3>
-      )}
+        <p className="type-body mt-1 text-text-primary" data-l="ko">
+          {publication.titleKo}
+        </p>
+      ) : null}
+      <p className="type-body mt-1 text-text-primary">
+        <T v={l(publication.descriptionKo ?? publication.description, publication.description)} />
+      </p>
       <p className="type-body mt-2 text-text-secondary">
         {publication.authors.map((author, index) => (
           <span key={author.name}>

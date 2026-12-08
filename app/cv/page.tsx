@@ -1,3 +1,4 @@
+import { T, l } from "@/lib/i18n";
 import type { Metadata } from "next";
 import PublicationItem from "@/components/PublicationItem";
 import { newsItems } from "@/data/news";
@@ -14,7 +15,7 @@ const education: Entry[] = [
   {
     date: "2022.03 – 2027.02",
     titleKo: "이화여자대학교 융합콘텐츠학 학사",
-    linesKo: ["기업가정신 복수전공 · 심리학·철학 부전공"],
+    linesKo: ["벤처경영학 복수전공 · 철학·심리학 부전공"],
     title: "Ewha Womans University, B.S. in Content Convergence",
     lines: ["Double Major in Entrepreneurship · Minor in Psychology and Philosophy"]
   },
@@ -50,6 +51,16 @@ const research: Entry[] = [
   }
 ];
 
+const leadership: Entry[] = [
+  {
+    date: "2024.03 – 2024.12",
+    titleKo: "이화여자대학교 융합콘텐츠학과 학생회장",
+    linesKo: ["4개 부서 20명의 학생회를 이끌며 예산과 행사 운영을 맡았습니다."],
+    title: "Student Council President, Department of Content Convergence, Ewha Womans University",
+    lines: ["Led 20 members across four functions, managing budgets and event operations."]
+  }
+];
+
 const awards = [
   {
     date: "2025.04",
@@ -58,14 +69,21 @@ const awards = [
   },
   {
     date: "2024.12",
-    textKo: "XR Device Content Makeathon 과학기술정보통신부 장관상",
-    text: "Minister of Science and ICT Award, XR Device Content Makeathon"
+    textKo: "XR Device Content Makeathon 정보통신산업진흥원장상(우수상)",
+    text: "NIPA President's Award, XR Device Content Makeathon"
   },
   {
     date: "2022.12",
     textKo: "이화 소셜이코노미 스타트업 아카데미 Game Changer Award",
     text: "Game Changer Award, Ewha Social Economy Startup Academy"
   }
+];
+
+const skills = [
+  { group: "Research & Analysis", items: "Interviews · Focus Groups · Usability Testing · Literature Review · Python · Google Sheets" },
+  { group: "Design & Prototyping", items: "Figma · Adobe Photoshop · Adobe Illustrator · Adobe Aero" },
+  { group: "Development & Technology", items: "Unity · TouchDesigner · Arduino · Ren'Py" },
+  { group: "Marketing & Analytics", items: "Meta Ads · Meta Pixel · Amplitude" }
 ];
 
 function Timeline({ entries }: { entries: Entry[] }) {
@@ -75,31 +93,14 @@ function Timeline({ entries }: { entries: Entry[] }) {
         <article key={`${entry.date}-${entry.title}`} className="space-y-1">
           <p className="type-timeline-date text-text-primary">{entry.date}</p>
           <div className="border-l border-border pl-5">
-            {entry.titleKo ? (
-              <>
-                <p className="type-timeline-main text-text-primary">{entry.titleKo}</p>
-                {entry.linesKo?.map((line) => (
-                  <p key={line} className="type-timeline-sub mt-1 text-text-primary">
-                    {line}
-                  </p>
-                ))}
-                <p className="type-timeline-sub mt-3 text-[#6b6b6b]">{entry.title}</p>
-                {entry.lines?.map((line) => (
-                  <p key={line} className="type-timeline-sub mt-1 text-[#6b6b6b]">
-                    {line}
-                  </p>
-                ))}
-              </>
-            ) : (
-              <>
-                <p className="type-timeline-main text-text-primary">{entry.title}</p>
-                {entry.lines?.map((line) => (
-                  <p key={line} className="type-timeline-sub mt-1 text-text-primary">
-                    {line}
-                  </p>
-                ))}
-              </>
-            )}
+            <p className="type-timeline-main text-text-primary">
+              <T v={l(entry.titleKo ?? entry.title, entry.title)} />
+            </p>
+            {(entry.lines ?? []).map((line, index) => (
+              <p key={line} className="type-timeline-sub mt-1 text-text-primary">
+                <T v={l(entry.linesKo?.[index] ?? line, line)} />
+              </p>
+            ))}
           </div>
         </article>
       ))}
@@ -137,6 +138,10 @@ export default function CvPage() {
         <Timeline entries={research} />
       </Section>
 
+      <Section id="leadership" title="Leadership">
+        <Timeline entries={leadership} />
+      </Section>
+
       <Section id="publications" title="Publications">
         <div className="space-y-5">
           {sortedPublications.map((publication) => (
@@ -151,12 +156,22 @@ export default function CvPage() {
             <li key={award.text} className="flex gap-3">
               <span className="type-timeline-date w-20 shrink-0">{award.date}</span>
               <span>
-                {award.textKo}
-                <span className="mt-1 block text-[#6b6b6b]">{award.text}</span>
+                <T v={l(award.textKo, award.text)} />
               </span>
             </li>
           ))}
         </ul>
+      </Section>
+
+      <Section id="skills" title="Skills & Tools">
+        <dl className="space-y-4">
+          {skills.map((skill) => (
+            <div key={skill.group}>
+              <dt className="type-timeline-main text-text-primary">{skill.group}</dt>
+              <dd className="type-body text-text-primary">{skill.items}</dd>
+            </div>
+          ))}
+        </dl>
       </Section>
 
       <Section id="news" title="News">
@@ -165,8 +180,9 @@ export default function CvPage() {
             <article key={`${item.date}-${item.textKr}`} className="space-y-1">
               <p className="type-timeline-date text-text-primary">{item.date}</p>
               <div className="border-l border-border pl-5">
-                <p className="type-timeline-main text-text-primary">{item.textKr}</p>
-                <p className="type-timeline-sub mt-1 text-[#6b6b6b]">{item.textEn}</p>
+                <p className="type-timeline-main text-text-primary">
+                  <T v={l(item.textKr, item.textEn)} />
+                </p>
                 {item.linkUrl ? (
                   <a
                     href={item.linkUrl}

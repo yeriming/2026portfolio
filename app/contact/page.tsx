@@ -3,6 +3,7 @@ export default function ContactPage() {
     <div className="page-shell">
       <section className="content-zone">
         <h1 className="page-title type-page-title text-text-primary">Contact</h1>
+        <p className="type-body mt-3 text-text-primary">Let&apos;s explore what&apos;s possible.</p>
       </section>
 
       <section className="content-zone mt-8">

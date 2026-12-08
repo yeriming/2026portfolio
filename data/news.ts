@@ -43,8 +43,8 @@ export const newsItems: NewsItem[] = [
   },
   {
     date: "2024.12",
-    textKr: "XR Device Content Makeathon에서 과학기술정보통신부 장관상을 수상했습니다.",
-    textEn: "Received the Minister of Science and ICT Award at the XR Device Content Makeathon."
+    textKr: "XR Device Content Makeathon에서 정보통신산업진흥원장상(우수상)을 수상했습니다.",
+    textEn: "Received the NIPA President's Award at the XR Device Content Makeathon."
   },
   {
     date: "2024.08",

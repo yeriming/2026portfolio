@@ -90,7 +90,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             href={`/projects/${project.slug}`}
             className="type-cta rounded-lg border border-primary bg-primary px-2.5 py-1 text-text-primary transition hover:opacity-90 md:px-3 md:py-1.5"
           >
-            View Details →
+            View Details
           </Link>
           {project.paperLink ? (
             <a

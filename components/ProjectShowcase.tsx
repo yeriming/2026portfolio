@@ -99,7 +99,7 @@ export default function ProjectShowcase({ projects }: ProjectShowcaseProps) {
           ))}
         </div>
         <Link href="/work" className="type-meta font-medium text-text-secondary hover:text-text-primary">
-          View archive →
+          View archive
         </Link>
       </div>
     </section>
