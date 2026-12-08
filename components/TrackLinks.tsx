@@ -1,30 +1,17 @@
 import Link from "next/link";
-import { tracks, type TrackId } from "@/data/work";
+import { tracks } from "@/data/work";
 
-type TrackLinksProps = {
-  active?: TrackId | "all";
-  /** Adds an "All" tab (Work page). */
-  showAll?: boolean;
-};
-
-export default function TrackLinks({ active, showAll = false }: TrackLinksProps) {
-  const options = [
-    ...(showAll ? [{ id: "all", label: "All", href: "/work" }] : []),
-    ...tracks.map((track) => ({ id: track.id as string, label: track.label, href: `/work?for=${track.id}` }))
-  ];
-
+/** Home shortcuts into the role-filtered work list. */
+export default function TrackLinks() {
   return (
     <nav aria-label="Work by role" className="flex flex-wrap gap-2">
-      {options.map((option) => (
+      {tracks.map((track) => (
         <Link
-          key={option.id}
-          href={option.href}
-          aria-current={active === option.id ? "page" : undefined}
-          className={`type-cta hover:no-underline rounded-full border border-text-primary px-5 py-2 transition ${
-            active === option.id ? "bg-primary text-black" : "text-text-primary hover:bg-primary-subtle"
-          }`}
+          key={track.id}
+          href={`/work?for=${track.id}`}
+          className="type-cta rounded-full border border-text-primary px-5 py-2 text-text-primary transition hover:bg-primary-subtle hover:no-underline"
         >
-          {option.label}
+          {track.label}
         </Link>
       ))}
     </nav>

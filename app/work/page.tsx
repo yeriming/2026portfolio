@@ -1,11 +1,9 @@
 import { T, l } from "@/lib/i18n";
 import type { Metadata } from "next";
 import SelectedWork from "@/components/SelectedWork";
-import TrackLinks from "@/components/TrackLinks";
-import WorkCard from "@/components/WorkCard";
 import WorkExplorer from "@/components/WorkExplorer";
 import { projects } from "@/data/projects";
-import { tracks, workMeta } from "@/data/work";
+import { tracks } from "@/data/work";
 
 export const metadata: Metadata = {
   title: "Work | Yerim Lee",
@@ -14,9 +12,6 @@ export const metadata: Metadata = {
 
 export default function WorkPage({ searchParams }: { searchParams: { for?: string } }) {
   const track = tracks.find((item) => item.id === searchParams.for);
-  const trackProjects = track
-    ? track.slugs.flatMap((slug) => projects.filter((project) => project.slug === slug))
-    : [];
 
   return (
     <div className="page-shell">
@@ -27,39 +22,19 @@ export default function WorkPage({ searchParams }: { searchParams: { for?: strin
         </p>
       </section>
 
-      <div className="mt-8">
-        <TrackLinks active={track?.id ?? "all"} showAll />
-      </div>
+      <section className="mt-12" aria-labelledby="selected-work">
+        <h2 id="selected-work" className="type-section-title text-text-primary">
+          Selected Work
+        </h2>
+        <SelectedWork />
+      </section>
 
-      {track ? (
-        <section className="mt-12" aria-labelledby="track-work">
-          <h2 id="track-work" className="type-section-title text-text-primary">
-            {track.label}
-          </h2>
-          <p className="type-body mt-3 max-w-2xl text-text-primary">
-            <T v={track.intro} />
-          </p>
-          <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-2">
-            {trackProjects.map((project) => (
-              <WorkCard key={project.slug} project={project} meta={workMeta[project.slug]} size="large" />
-            ))}
-          </div>
-        </section>
-      ) : (
-        <section className="mt-12" aria-labelledby="selected-work">
-          <h2 id="selected-work" className="type-section-title text-text-primary">
-            Selected Work
-          </h2>
-          <SelectedWork />
-        </section>
-      )}
-
-      <section className="mt-20 border-t border-border pt-14" aria-labelledby="all-work">
+      <section className="mt-20 scroll-mt-28 border-t border-border pt-14" aria-labelledby="all-work">
         <h2 id="all-work" className="type-section-title text-text-primary">
           All Work
         </h2>
         <div className="mt-6">
-          <WorkExplorer projects={projects} />
+          <WorkExplorer key={track?.id ?? "all"} projects={projects} initialRole={track?.id} />
         </div>
       </section>
     </div>
