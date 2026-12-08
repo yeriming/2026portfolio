@@ -27,7 +27,7 @@ export default function WorkCard({ project, meta, size = "regular" }: WorkCardPr
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={thumbSrc}
-            alt={text.short.ko}
+            alt={text.title.ko}
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
           />
@@ -41,7 +41,7 @@ export default function WorkCard({ project, meta, size = "regular" }: WorkCardPr
           <T v={text.type} /> · {formatYear(project.period)}
         </p>
         <h3 className="type-card-title mt-1 text-text-primary group-hover:underline group-hover:underline-offset-4">
-          <T v={text.short} />
+          <T v={text.title} />
         </h3>
         <p className="type-card-summary mt-1 text-text-primary">
           <T v={text.oneLiner} />

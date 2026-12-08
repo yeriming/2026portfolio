@@ -5,8 +5,6 @@ export type CaseSection = { title: string; body: L[]; flow?: FlowStep[]; paralle
 
 export type ProjectText = {
   title: L;
-  /** Card name. */
-  short: L;
   type: L;
   oneLiner: L;
   role: L;
@@ -37,7 +35,6 @@ const REFLECTION = "Reflection";
 export const projectText: Record<string, ProjectText> = {
   fictory: {
     title: l("Nworld: 웹툰 팬을 위한 AI 2차 창작 플랫폼", "Nworld: An AI Fan-Creation Platform for Webtoon Fans"),
-    short: same("Nworld"),
     type: l("UI 디자인 수업 · 서비스 기획안", "UI design course · Service concept"),
     oneLiner: l(
       "웹툰 팬이 AI 캐릭터와 장면을 직접 연출하고 공유하는 2차 창작 플랫폼 기획안",
@@ -98,7 +95,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   abit: {
     title: l("abit: 맥락 기반 블로그 소재 제공 서비스", "abit: A Context-Based Blog Material Service"),
-    short: same("abit"),
     type: l("융합콘텐츠캡스톤디자인 · 피지컬 프로덕트", "Capstone design · Physical product"),
     oneLiner: l(
       "스쳐 지나간 일상을 블로그 소재로 만들어 주는 AI 키링과 앱",
@@ -188,7 +184,6 @@ export const projectText: Record<string, ProjectText> = {
       "소아 환자 경험 연구: 소셜로봇 상호작용과 MRI 준비",
       "Pediatric Care Experience Research: Social Robot Interaction & MRI Preparation"
     ),
-    short: l("삼성서울병원 — 소셜로봇 · MRI 연구", "Samsung Medical Center — Social Robot & MRI"),
     type: l("병원 연구 · 캐릭터 콘텐츠 · 스코핑 리뷰", "Hospital research · Character content · Scoping review"),
     oneLiner: l(
       "병원에 온 아이의 경험을 살핀 연구: 소셜로봇과의 대화, 비진정 MRI 준비",
@@ -260,7 +255,6 @@ export const projectText: Record<string, ProjectText> = {
       "Le Petit Care: AI 기반 확장현실로 구현한 아동 맞춤형 ADHD 증상 관리 디자인",
       "Le Petit Care: A Child-Attuned Design for Personalized ADHD Symptom Management Through AI-powered Extended Reality"
     ),
-    short: same("Le Petit Care"),
     type: l("헬스케어 · XR · 학생 디자인 경진", "Healthcare · XR · Student design competition"),
     oneLiner: l(
       "ADHD 아동이 『어린 왕자』 속 미션을 하며 증상을 확인받고 맞춤 훈련을 하는 AI·XR 프로그램",
@@ -341,7 +335,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "romanticeuro-ads": {
     title: l("로맨틱유로 Meta 릴스 광고 퍼포먼스 마케팅", "RomanticEuro: Performance Marketing with Meta Reels Ads"),
-    short: l("로맨틱유로", "RomanticEuro"),
     type: l("산학협력 · 퍼포먼스 마케팅", "Industry partnership · Performance marketing"),
     oneLiner: l(
       "유럽 세미패키지 여행사의 릴스 광고를 가설 수립부터 데이터 확인까지 진행",
@@ -411,7 +404,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   sophybara: {
     title: l("SophyBARA: 멀티 철학자 에이전트 토론", "SophyBARA: Reviving Philosophical Discourse through Anthropomorphic Capybara Agents"),
-    short: same("SophyBARA"),
     type: l("연구 · AI 멀티에이전트", "Research · AI multi-agent"),
     oneLiner: l("카피바라 철학자 에이전트들과 함께 토론하는 AI 플랫폼", "An AI platform for debating with capybara philosopher agents"),
     role: l("컨셉 디자인, HCI 프레이밍", "Concept design, HCI framing"),
@@ -428,7 +420,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "xreal-xmc-uxr-lab": {
     title: l("Xnode: XR 제작팀을 위한 AI 협업 플랫폼", "Xnode: An AI-assisted Collaboration Platform for XR Production Teams"),
-    short: same("Xnode"),
     type: l("협업 플랫폼 · UX 리서치", "Collaboration platform · UX research"),
     oneLiner: l("XR 제작팀의 맥락 공유를 돕는 AI 협업 플랫폼", "An AI collaboration platform that helps XR teams share context"),
     role: l("UX 리서처", "UX researcher"),
@@ -446,7 +437,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "xr-ay-contamination-prevention": {
     title: l("XR-ay: 수술 환경에서 오염 방지를 위한 XR", "XR-ay: XR-based Contamination Prevention Feedback for Surgical Environments"),
-    short: same("XR-ay"),
     type: l("UX 디자인 수업 · XR", "UX design course · XR"),
     oneLiner: l("수술실의 오염 상황을 알아차리고 예방하도록 돕는 XR 피드백 시스템 제안", "A proposed XR feedback system for noticing and preventing contamination in surgery"),
     role: l("문제 정의, 선행연구 분석, 인터랙션 컨셉", "Problem framing, prior work, interaction concept"),
@@ -461,7 +451,6 @@ export const projectText: Record<string, ProjectText> = {
       "소셜로봇의 눈과 믿음이 관점 수용에 미치는 영향",
       "Can It See or Just Look? The Role of Eyes and Beliefs in Visual Perspective Taking with Social Robots"
     ),
-    short: l("소셜로봇 관점 수용", "Visual Perspective Taking"),
     type: l("HRI 실험 연구", "HRI experiment"),
     oneLiner: l("로봇의 눈과 '볼 수 있다'는 믿음이 관점 수용에 미치는 영향을 본 실험", "An experiment on how a robot's eyes and beliefs about its sight affect perspective taking"),
     role: l("연구 프레이밍, 실험 디자인", "Study framing, experiment design"),
@@ -476,7 +465,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "campus-visual-beauty-service": {
     title: l("교정의 시각적 아름다움에 관한 사용자 연구와 서비스 제안", "Campus Visual Beauty: User Research and Service Proposal"),
-    short: l("교정의 시각적 아름다움", "Campus Visual Beauty"),
     type: l("사용자 연구 수업", "User research course"),
     oneLiner: l("학생들이 교정의 아름다움을 즐기는 방식을 조사하고 서비스 방향을 제안", "How students enjoy their campus's beauty, and a service direction from it"),
     role: l("관찰·FGI, 인사이트 정리, 컨셉", "Observation, focus groups, synthesis, concept"),
@@ -488,7 +476,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "busking-performer-ux-design": {
     title: l("버스킹 공연자를 위한 사용자 경험 디자인", "Experience Design for Busking Performers"),
-    short: l("버스킹 경험 디자인", "Busking Experience Design"),
     type: l("UX 디자인 수업", "UX design course"),
     oneLiner: l("버스킹 공연자와 관객의 상호작용을 조사하고 AR 무대 시나리오를 제안", "Research on performer-audience interaction and AR stage scenarios"),
     role: l("관찰·FGI, 인사이트 정리, 시나리오", "Observation, focus groups, synthesis, scenarios"),
@@ -500,7 +487,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "jeonsim-cheongchun-manchan": {
     title: l("전심전력 청춘만찬: 급식 카드 AR 체험", "Jeonsim Cheongchun Manchan: A School-Lunch Card AR Experience"),
-    short: l("전심전력 청춘만찬", "Jeonsim Cheongchun Manchan"),
     type: l("Color:ing 9기 전시 작품", "Color:ing 9th exhibition"),
     oneLiner: l("급식 카드의 QR을 찍으면 급식판 위에 메뉴가 나타나는 AR 전시 체험", "Scan a lunch card and the dish appears on your tray in AR"),
     role: l("기획부터 AR 구현까지", "From concept to AR build"),
@@ -521,7 +507,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "gaenjigaeng-hipgaeng-dosa": {
     title: l("갠지갱! 힙갱도사 납시오: 국악 인터랙티브 미디어 아트", "Gaenjigaeng! Enter the Hip-gaeng Master: Gugak Interactive Media Art"),
-    short: l("갠지갱! 힙갱도사 납시오", "Gaenjigaeng! Hip-gaeng Master"),
     type: l("Color:ing 8기 전시 작품", "Color:ing 8th exhibition"),
     oneLiner: l("버튼을 누르면 국악 소리와 그래픽이 반응하는 인터랙티브 미디어 아트", "Interactive media art where buttons set off Korean traditional music and graphics"),
     role: l("기획부터 사운드 구성까지", "From concept to sound"),
@@ -542,7 +527,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "train-of-danger": {
     title: l("위험한 열차: 지하철 1호선 빌런 텍스트 노벨 게임", "Train of Danger: A Visual Novel about Seoul Line 1 Villains"),
-    short: l("위험한 열차", "Train of Danger"),
     type: l("Color:ing 8기 전시 작품 · 게임", "Color:ing 8th exhibition · Game"),
     oneLiner: l("지하철 1호선 빌런 밈을 소재로 한 선택형 텍스트 노벨 게임", "A choice-based visual novel built on the Seoul Line 1 villain meme"),
     role: l("팀 리더·PM, 게임 개발, 스토리텔링·굿즈 기획", "Team lead and PM, development, story and goods"),
@@ -562,7 +546,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "nh-open-innovation": {
     title: l("NH농협은행 AI·디지털자산 오픈이노베이션 딜소싱", "NH NongHyup Bank: Open Innovation Deal Sourcing in AI and Digital Assets"),
-    short: l("NH농협은행 딜소싱", "NH Bank Deal Sourcing"),
     type: l("산학협력 · 벤처투자 동향 분석", "Industry partnership · Venture investment research"),
     oneLiner: l("은행의 업무를 먼저 이해하고 AI·디지털자산 협력 기회를 조사", "Studying the bank's work first, then looking for AI and digital asset partnerships"),
     role: l("조직·기업 조사, 투자 동향 DB, 규제 검토", "Organization and company research, investment database, regulation review"),
@@ -581,7 +564,6 @@ export const projectText: Record<string, ProjectText> = {
   },
   "retail-ai-ma-valueup": {
     title: l("AI 리테일 자동화 스타트업 M&A 밸류업 전략", "M&A Value-up Strategy for an AI Retail Automation Startup"),
-    short: l("M&A 밸류업 전략", "M&A Value-up Strategy"),
     type: l("산학협력 · M&A", "Industry partnership · M&A"),
     oneLiner: l("경쟁·거래 사례를 분석해 밸류업과 인수 전략을 검토", "Analyzing competitors and deals to shape value-up and acquisition options"),
     role: l("경쟁·거래 사례 조사, 밸류업 시나리오 정리", "Competitor and deal research, value-up scenarios"),
